@@ -1,0 +1,3002 @@
+[
+  {
+    "id": 1,
+    "chapter": 1,
+    "front": "What patient population defines critical care nursing?",
+    "back": "Patients with life-threatening or potentially life-threatening conditions who have reduced or exhausted physiologic reserve and require continuous, vigilant surveillance with rapid intervention."
+  },
+  {
+    "id": 2,
+    "chapter": 1,
+    "front": "What are the eight patient characteristics in the AACN Synergy Model?",
+    "back": "Resiliency, vulnerability, stability, complexity, resource availability, participation in care, participation in decision making, and predictability."
+  },
+  {
+    "id": 3,
+    "chapter": 1,
+    "front": "What is the central premise of the AACN Synergy Model?",
+    "back": "The needs of patients and families drive the competencies nurses must bring, and optimal outcomes occur when nurse characteristics match patient characteristics."
+  },
+  {
+    "id": 4,
+    "chapter": 1,
+    "front": "What does the SBAR communication tool stand for?",
+    "back": "Situation, Background, Assessment, and Recommendation, providing a shared format for escalating concern and handing off care."
+  },
+  {
+    "id": 5,
+    "chapter": 1,
+    "front": "What does the ABCDEF bundle from the PADIS framework include?",
+    "back": "Assess and manage pain, Both spontaneous awakening and breathing trials, Choice of analgesia and sedation, Delirium assessment and management, Early mobility, and Family engagement."
+  },
+  {
+    "id": 6,
+    "chapter": 1,
+    "front": "What outcomes are associated with consistent application of the ABCDEF bundle?",
+    "back": "More ventilator-free days, less delirium, earlier mobility, and lower mortality."
+  },
+  {
+    "id": 7,
+    "chapter": 1,
+    "front": "What are the recurring iatrogenic hazards in the ICU?",
+    "back": "Central line-associated bloodstream infection, catheter-associated urinary tract infection, ventilator-associated pneumonia, pressure injury, venous thromboembolism, and medication error."
+  },
+  {
+    "id": 8,
+    "chapter": 1,
+    "front": "To what degree should the head of the bed be elevated to reduce ventilator-associated events?",
+    "back": "Between 30 and 45 degrees, combined with daily sedation interruption and oral care."
+  },
+  {
+    "id": 9,
+    "chapter": 1,
+    "front": "Name common high-alert medications in critical care.",
+    "back": "Heparin and other anticoagulants, insulin, concentrated electrolytes such as potassium chloride, opioids, neuromuscular blockers, and vasoactive infusions."
+  },
+  {
+    "id": 10,
+    "chapter": 1,
+    "front": "What does the ATLS primary survey (ABCDE) address?",
+    "back": "Airway with cervical spine protection, Breathing, Circulation with hemorrhage control, Disability (neurologic status), and Exposure with environmental control, each corrected before moving on."
+  },
+  {
+    "id": 11,
+    "chapter": 1,
+    "front": "What are the principles of damage-control resuscitation?",
+    "back": "Stopping hemorrhage, limiting crystalloid, transfusing balanced ratios of red cells, plasma, and platelets near 1:1:1, and tolerating permissive hypotension until surgical control in selected patients without head injury."
+  },
+  {
+    "id": 12,
+    "chapter": 1,
+    "front": "What is the lethal triad in trauma?",
+    "back": "Hypothermia, acidosis, and coagulopathy, which the nurse helps prevent by warming fluids and the patient and monitoring acid-base and coagulation status."
+  },
+  {
+    "id": 13,
+    "chapter": 1,
+    "front": "What does the AMPLE mnemonic gather during the secondary survey?",
+    "back": "Allergies, Medications, Past illnesses, Last meal, and Events of the injury."
+  },
+  {
+    "id": 14,
+    "chapter": 1,
+    "front": "What is post-intensive care syndrome?",
+    "back": "The constellation of physical weakness, cognitive impairment, and psychological symptoms including anxiety, depression, and post-traumatic stress that persists after ICU discharge."
+  },
+  {
+    "id": 15,
+    "chapter": 1,
+    "front": "What is moral distress in critical care nursing?",
+    "back": "Distress that arises when a nurse knows the ethically appropriate action but feels constrained from taking it."
+  },
+  {
+    "id": 16,
+    "chapter": 1,
+    "front": "What does the golden hour principle express in trauma care?",
+    "back": "That survival from severe injury depends on reaching definitive hemorrhage control quickly."
+  },
+  {
+    "id": 17,
+    "chapter": 2,
+    "front": "Why is trend more important than a single value in critical care assessment?",
+    "back": "A reading such as 92/50 is interpreted differently depending on the prior trend; the nurse builds and updates a mental model of normal for the specific patient and watches for deviation."
+  },
+  {
+    "id": 18,
+    "chapter": 2,
+    "front": "What is closed-loop evaluation in assessment?",
+    "back": "Every intervention generates a prediction, and the nurse returns to confirm whether it came true; a failure to improve is diagnostic information prompting reassessment of the original interpretation."
+  },
+  {
+    "id": 19,
+    "chapter": 2,
+    "front": "What does the Glasgow Coma Scale score, and what change is significant?",
+    "back": "Eye opening, verbal response, and motor response for a total of 3 to 15; a drop of two or more points is a significant event."
+  },
+  {
+    "id": 20,
+    "chapter": 2,
+    "front": "What is the range of the Richmond Agitation-Sedation Scale (RASS) and a typical sedation target?",
+    "back": "RASS ranges from +4 (combative) to -5 (unarousable), with a typical target of 0 to -2 for light sedation."
+  },
+  {
+    "id": 21,
+    "chapter": 2,
+    "front": "What does the CAM-ICU tool assess?",
+    "back": "Acute change, inattention, altered consciousness, and disorganized thinking to screen for delirium, the most common form of which is hypoactive and most often missed."
+  },
+  {
+    "id": 22,
+    "chapter": 2,
+    "front": "How is oliguria defined and why does it matter?",
+    "back": "Urine output less than 0.5 mL/kg/hr; it is an early and sensitive marker of hypoperfusion and acute kidney injury because the kidney is sacrificed early in shock."
+  },
+  {
+    "id": 23,
+    "chapter": 2,
+    "front": "What does a narrowing pulse pressure suggest?",
+    "back": "Falling stroke volume; it is a subtle early sign of hemorrhage."
+  },
+  {
+    "id": 24,
+    "chapter": 2,
+    "front": "Why is respiratory rate considered the most predictive vital sign?",
+    "back": "A sustained rate above 20 to 22 is among the strongest early warnings of deterioration and is most strongly associated with subsequent cardiac arrest, yet it is the most often neglected."
+  },
+  {
+    "id": 25,
+    "chapter": 2,
+    "front": "What lactate levels signal concern in critical care?",
+    "back": "A level above 2 mmol/L warrants attention and above 4 mmol/L is associated with serious shock and mortality; falling lactate over hours indicates effective resuscitation."
+  },
+  {
+    "id": 26,
+    "chapter": 2,
+    "front": "What potassium values threaten lethal arrhythmias?",
+    "back": "Potassium outside the normal range of 3.5 to 5.0 mmol/L; a value above 6.5 is a critical value demanding immediate action."
+  },
+  {
+    "id": 27,
+    "chapter": 2,
+    "front": "What MAP is generally targeted in shock states?",
+    "back": "A mean arterial pressure of 65 mmHg or above."
+  },
+  {
+    "id": 28,
+    "chapter": 2,
+    "front": "What are the four iterative steps of the clinical judgment model?",
+    "back": "Noticing relevant cues, interpreting their meaning, responding with appropriate action, and reflecting on the result to refine future judgment."
+  },
+  {
+    "id": 29,
+    "chapter": 2,
+    "front": "What does the NEWS2 early warning score aggregate?",
+    "back": "Respiratory rate, oxygen saturation, supplemental oxygen use, temperature, systolic blood pressure, heart rate, and level of consciousness into a single number triggering escalating responses."
+  },
+  {
+    "id": 30,
+    "chapter": 2,
+    "front": "When should a nurse activate the rapid response team?",
+    "back": "Based on clear physiologic triggers or simply being seriously worried about a patient, never delaying out of fear of overreacting."
+  },
+  {
+    "id": 31,
+    "chapter": 2,
+    "front": "What pattern points toward early shock before frank hypotension appears?",
+    "back": "The combination of tachycardia, tachypnea, narrowing pulse pressure, and falling urine output."
+  },
+  {
+    "id": 32,
+    "chapter": 2,
+    "front": "Why may new confusion or agitation be an early warning sign?",
+    "back": "It may be the first sign of hypoxia or hypoperfusion, since the brain is exquisitely sensitive to inadequate oxygen delivery."
+  },
+  {
+    "id": 33,
+    "chapter": 3,
+    "front": "What relationships define blood pressure and cardiac output?",
+    "back": "Blood pressure is cardiac output times systemic vascular resistance; cardiac output is heart rate times stroke volume, and stroke volume depends on preload, contractility, and afterload."
+  },
+  {
+    "id": 34,
+    "chapter": 3,
+    "front": "Where is the transducer leveled for invasive pressure monitoring?",
+    "back": "To the phlebostatic axis, the fourth intercostal space at the midaxillary line, approximating the level of the right atrium, then zeroed to atmospheric pressure."
+  },
+  {
+    "id": 35,
+    "chapter": 3,
+    "front": "What does the square wave (dynamic response) test verify?",
+    "back": "That the pressure system is neither overdamped, which blunts the waveform and underestimates systolic pressure, nor underdamped, which exaggerates it."
+  },
+  {
+    "id": 36,
+    "chapter": 3,
+    "front": "At what point in the respiratory cycle are invasive pressures read?",
+    "back": "At end-expiration, the point at which intrathoracic pressure least distorts the intravascular measurement."
+  },
+  {
+    "id": 37,
+    "chapter": 3,
+    "front": "What are the five Ps of limb ischemia monitored with an arterial line?",
+    "back": "Pain, pallor, pulselessness, paresthesia, and poikilothermia."
+  },
+  {
+    "id": 38,
+    "chapter": 3,
+    "front": "What is the normal central venous pressure (CVP), and what is its limitation?",
+    "back": "Roughly 2 to 6 mmHg; it is an unreliable predictor of fluid responsiveness when used alone and must be interpreted against intrathoracic conditions like high PEEP, tamponade, or abdominal hypertension."
+  },
+  {
+    "id": 39,
+    "chapter": 3,
+    "front": "What does a low central venous oxygen saturation (ScvO2) suggest?",
+    "back": "A value below about 70 percent suggests oxygen delivery is inadequate relative to demand, as in low cardiac output or anemia."
+  },
+  {
+    "id": 40,
+    "chapter": 3,
+    "front": "How is a suspected air embolism managed?",
+    "back": "Place the patient in left lateral Trendelenburg to trap air in the right ventricle and provide high-flow oxygen."
+  },
+  {
+    "id": 41,
+    "chapter": 3,
+    "front": "What is the normal pulmonary artery wedge pressure and what does it estimate?",
+    "back": "8 to 12 mmHg; it estimates left atrial pressure and left ventricular preload."
+  },
+  {
+    "id": 42,
+    "chapter": 3,
+    "front": "What is the normal cardiac index?",
+    "back": "2.5 to 4.0 liters per minute per square meter, quantifying the adequacy of flow adjusted for body size."
+  },
+  {
+    "id": 43,
+    "chapter": 3,
+    "front": "What stroke volume variation or pulse pressure variation threshold suggests fluid responsiveness?",
+    "back": "Values above roughly 12 to 13 percent suggest the patient will respond to fluid, assuming regular rhythm, controlled ventilation, and adequate tidal volumes."
+  },
+  {
+    "id": 44,
+    "chapter": 3,
+    "front": "Why is the passive leg raise a reliable test of fluid responsiveness?",
+    "back": "It transiently shifts venous blood centrally and is reversible, usable in spontaneously breathing patients and those with arrhythmia, using the patient's own blood rather than administered fluid."
+  },
+  {
+    "id": 45,
+    "chapter": 3,
+    "front": "What is the first-line vasopressor for most shock, and its typical dose range?",
+    "back": "Norepinephrine, titrated from about 0.01 to 0.5 micrograms per kilogram per minute and higher in refractory cases, providing potent vasoconstriction with modest inotropy."
+  },
+  {
+    "id": 46,
+    "chapter": 3,
+    "front": "What is the usual fixed dose of vasopressin in shock?",
+    "back": "Around 0.03 units per minute, added to spare catecholamine dose."
+  },
+  {
+    "id": 47,
+    "chapter": 3,
+    "front": "How is vasopressor extravasation treated?",
+    "back": "With phentolamine infiltration into the affected tissue to reverse vasoconstriction; topical nitroglycerin paste is an adjunct."
+  },
+  {
+    "id": 48,
+    "chapter": 3,
+    "front": "Why must vasoactive infusions never be abruptly stopped?",
+    "back": "Sudden withdrawal can precipitate profound, life-threatening hypotension, so they are weaned in small, deliberate steps."
+  },
+  {
+    "id": 49,
+    "chapter": 4,
+    "front": "What is the correct definition of shock?",
+    "back": "A state of inadequate tissue perfusion in which oxygen delivery fails to meet cellular metabolic demands, forcing anaerobic metabolism; it is not low blood pressure and can exist with a normal pressure."
+  },
+  {
+    "id": 50,
+    "chapter": 4,
+    "front": "What three components determine oxygen delivery (DO2)?",
+    "back": "Cardiac output and arterial oxygen content, which depends overwhelmingly on hemoglobin concentration and its oxygen saturation."
+  },
+  {
+    "id": 51,
+    "chapter": 4,
+    "front": "What are the signs of compensated shock?",
+    "back": "Tachycardia (often first), narrowing pulse pressure, cool pale or mottled extremities, delayed capillary refill, falling urine output, anxiety or restlessness, and rising lactate, all while blood pressure is preserved."
+  },
+  {
+    "id": 52,
+    "chapter": 4,
+    "front": "Which patients may not mount a tachycardic response to shock?",
+    "back": "Older adults, patients on beta-blockers, and those with pacemakers; their shock announces itself through confusion, weakness, or a modest blood pressure fall instead."
+  },
+  {
+    "id": 53,
+    "chapter": 4,
+    "front": "What characterizes decompensated (progressive) shock?",
+    "back": "Blood pressure falls (often suddenly), with worsening mental status, marked oliguria or anuria, cold clammy skin, metabolic acidosis impairing contractility, and a steeply rising lactate."
+  },
+  {
+    "id": 54,
+    "chapter": 4,
+    "front": "What is the hemodynamic profile of hypovolemic shock?",
+    "back": "Low preload, low cardiac output, and high compensatory systemic vascular resistance, producing cold, vasoconstricted skin."
+  },
+  {
+    "id": 55,
+    "chapter": 4,
+    "front": "What is the hemodynamic profile of cardiogenic shock?",
+    "back": "High preload with congestion and elevated filling pressures, low cardiac output, and high systemic vascular resistance; the patient is hypotensive with cold extremities yet has crackles and elevated jugular venous pressure."
+  },
+  {
+    "id": 56,
+    "chapter": 4,
+    "front": "What are the classic causes of obstructive shock?",
+    "back": "Tension pneumothorax, cardiac tamponade, and massive pulmonary embolism; output falls despite a normal heart because something physically obstructs the circulation."
+  },
+  {
+    "id": 57,
+    "chapter": 4,
+    "front": "What is the hemodynamic signature of distributive shock?",
+    "back": "Low systemic vascular resistance with warm, flushed skin early and a normal or elevated cardiac output, distinguishing it from the cold shock of other categories."
+  },
+  {
+    "id": 58,
+    "chapter": 4,
+    "front": "How is septic shock defined?",
+    "back": "The subset of sepsis with persistent hypotension requiring vasopressors to maintain a MAP of 65 mmHg and a lactate above 2 mmol/L despite adequate fluid resuscitation."
+  },
+  {
+    "id": 59,
+    "chapter": 4,
+    "front": "What is the initial crystalloid resuscitation volume for sepsis-induced hypoperfusion?",
+    "back": "About 30 mL/kg of balanced crystalloid for hypotension or elevated lactate, after which fluid is guided by dynamic measures."
+  },
+  {
+    "id": 60,
+    "chapter": 4,
+    "front": "What is lactate clearance and what target is associated with improved survival?",
+    "back": "The percentage fall from the initial level over the first two to six hours; a clearance of at least 10 to 20 percent over the first two hours is associated with improved survival."
+  },
+  {
+    "id": 61,
+    "chapter": 4,
+    "front": "What capillary refill time marks hypoperfusion?",
+    "back": "A refill beyond three seconds, measured by pressing a fingertip or kneecap; it is a validated, repeatable bedside endpoint."
+  },
+  {
+    "id": 62,
+    "chapter": 4,
+    "front": "Approximately how much blood does the passive leg raise autotransfuse?",
+    "back": "Roughly 300 milliliters of venous blood toward the heart; a rise in cardiac output or pulse pressure of about 10 percent predicts fluid responsiveness."
+  },
+  {
+    "id": 63,
+    "chapter": 4,
+    "front": "Why may venous oxygen saturation be normal or high in septic shock despite tissue hypoxia?",
+    "back": "Microcirculatory shunting and impaired extraction send blood past cells that cannot extract oxygen from it, so ScvO2 is interpreted alongside lactate rather than alone."
+  },
+  {
+    "id": 64,
+    "chapter": 4,
+    "front": "What organ systems are at risk after prolonged hypoperfusion in shock?",
+    "back": "The kidneys, gut, liver, and lungs; shock is the common pathway into multiple organ dysfunction syndrome, monitored by urine output, creatinine, feeding tolerance, liver enzymes, and oxygenation."
+  },
+  {
+    "id": 65,
+    "chapter": 5,
+    "front": "What ATLS class of hemorrhage corresponds to 15 to 30 percent blood loss and what are its signs?",
+    "back": "Class II (about 750 to 1500 mL), producing tachycardia above 100, narrowing pulse pressure, anxiety, and delayed capillary refill while systolic pressure is often still preserved."
+  },
+  {
+    "id": 66,
+    "chapter": 5,
+    "front": "What base deficit or lactate value signals significant hypoperfusion regardless of blood pressure?",
+    "back": "A base deficit worse than negative 6 mmol/L or a serum lactate above 4 mmol/L."
+  },
+  {
+    "id": 67,
+    "chapter": 5,
+    "front": "What is the shock index and what value predicts need for transfusion?",
+    "back": "Heart rate divided by systolic blood pressure; a value above 0.9 predicts the need for transfusion, correlates with mortality, and rises before overt hypotension."
+  },
+  {
+    "id": 68,
+    "chapter": 5,
+    "front": "Into what five places can a trauma patient lose blood?",
+    "back": "The chest, the abdomen, the pelvis and retroperitoneum, the long bones, or onto the floor at the scene."
+  },
+  {
+    "id": 69,
+    "chapter": 5,
+    "front": "What systolic target defines permissive hypotension, and when is it abandoned?",
+    "back": "Around 80 to 90 mmHg or a palpable radial pulse in penetrating torso trauma without head injury; it is abandoned in traumatic brain injury where a systolic of at least 110 mmHg is maintained."
+  },
+  {
+    "id": 70,
+    "chapter": 5,
+    "front": "What is the lethal triad and how do nursing interventions target it?",
+    "back": "Hypothermia, acidosis, and coagulopathy; active warming, a fluid warmer on every blood line, minimizing exposure, and avoiding excess crystalloid preserve clotting function."
+  },
+  {
+    "id": 71,
+    "chapter": 5,
+    "front": "When is a massive transfusion protocol classically activated?",
+    "back": "When 10 or more units of red cells are anticipated in 24 hours, or 4 or more units in one hour with ongoing bleeding."
+  },
+  {
+    "id": 72,
+    "chapter": 5,
+    "front": "What is the balanced transfusion ratio in massive transfusion?",
+    "back": "A 1:1:1 ratio of plasma, platelets, and packed red blood cells, reconstituting something close to whole blood; low-titer group O whole blood is used where available."
+  },
+  {
+    "id": 73,
+    "chapter": 5,
+    "front": "Why does citrate toxicity occur in massive transfusion and how is it treated?",
+    "back": "Citrate anticoagulant binds calcium, causing hypocalcemia that impairs coagulation and myocardial contractility; treated with IV calcium chloride 1 gram or calcium gluconate 2 to 3 grams guided by ionized calcium levels."
+  },
+  {
+    "id": 74,
+    "chapter": 5,
+    "front": "What is the tranexamic acid (TXA) regimen for bleeding trauma and its time window?",
+    "back": "1 gram IV over 10 minutes within 3 hours of injury, followed by 1 gram infused over 8 hours; given after 3 hours it may increase mortality."
+  },
+  {
+    "id": 75,
+    "chapter": 5,
+    "front": "How is warfarin reversed in trauma?",
+    "back": "With four-factor prothrombin complex concentrate and vitamin K."
+  },
+  {
+    "id": 76,
+    "chapter": 5,
+    "front": "What are the reversal agents for dabigatran and for factor Xa inhibitors?",
+    "back": "Dabigatran is reversed with idarucizumab; apixaban and rivaroxaban with andexanet alfa where available or prothrombin complex concentrate as an alternative."
+  },
+  {
+    "id": 77,
+    "chapter": 5,
+    "front": "What crystalloid is preferred for nonhemorrhagic hypovolemia and why?",
+    "back": "Balanced crystalloid such as lactated Ringer's or Plasma-Lyte, because large volumes of normal saline can cause hyperchloremic metabolic acidosis and worsen kidney injury."
+  },
+  {
+    "id": 78,
+    "chapter": 5,
+    "front": "What urine output target guides burn fluid resuscitation in adults?",
+    "back": "Roughly 0.5 mL/kg/hr; the nurse titrates the rate hour by hour rather than infusing the calculated Parkland volume blindly to avoid fluid creep."
+  },
+  {
+    "id": 79,
+    "chapter": 5,
+    "front": "What signs suggest abdominal compartment syndrome after aggressive resuscitation?",
+    "back": "Rising bladder pressures, a tense distended abdomen, falling urine output, and rising airway pressures together."
+  },
+  {
+    "id": 80,
+    "chapter": 6,
+    "front": "What is the underlying problem in distributive shock?",
+    "back": "A failure of vascular tone with widespread vasodilation that drops systemic vascular resistance, pooling blood and creating an effective hypovolemia even when total body fluid is normal or high."
+  },
+  {
+    "id": 81,
+    "chapter": 6,
+    "front": "What is the hemodynamic profile that separates distributive shock from hypovolemic and cardiogenic shock?",
+    "back": "Low systemic vascular resistance with normal or high cardiac output (a hyperdynamic state), versus the high resistance the body produces in the other forms."
+  },
+  {
+    "id": 82,
+    "chapter": 6,
+    "front": "What three findings define a positive quick SOFA?",
+    "back": "A respiratory rate of 22 or more, altered mentation, or a systolic blood pressure of 100 mmHg or less; two of three flag risk."
+  },
+  {
+    "id": 83,
+    "chapter": 6,
+    "front": "What does the Surviving Sepsis Campaign first-hour bundle include?",
+    "back": "Blood cultures before antibiotics, broad-spectrum antibiotics within the first hour, measure and remeasure lactate, and 30 mL/kg balanced crystalloid within the first 3 hours for hypoperfusion."
+  },
+  {
+    "id": 84,
+    "chapter": 6,
+    "front": "What is the first-line vasopressor and dose range in septic shock?",
+    "back": "Norepinephrine, typically titrated from 0.05 to 0.5 micrograms per kilogram per minute, providing alpha-mediated vasoconstriction with modest inotropy."
+  },
+  {
+    "id": 85,
+    "chapter": 6,
+    "front": "What second and third agents are added in catecholamine-refractory septic shock?",
+    "back": "Vasopressin at a fixed 0.03 units per minute is added second, epinephrine is the usual third agent, and IV hydrocortisone 200 mg per day is added for refractory shock or relative adrenal insufficiency."
+  },
+  {
+    "id": 86,
+    "chapter": 6,
+    "front": "What glucose target is maintained in the septic patient?",
+    "back": "Glucose is kept below 180 mg/dL, checked frequently."
+  },
+  {
+    "id": 87,
+    "chapter": 6,
+    "front": "What is the single most important intervention in anaphylaxis, and its dose and route?",
+    "back": "Intramuscular epinephrine 0.3 to 0.5 mg of the 1 mg/mL concentration into the anterolateral thigh, repeated every 5 to 15 minutes as needed; any delay increases mortality."
+  },
+  {
+    "id": 88,
+    "chapter": 6,
+    "front": "Why is intramuscular epinephrine preferred over subcutaneous in anaphylaxis?",
+    "back": "Absorption is faster and more reliable; the concentrated IM formulation must never be given intravenously."
+  },
+  {
+    "id": 89,
+    "chapter": 6,
+    "front": "What agent is used for anaphylaxis in patients on beta-blockers who resist epinephrine?",
+    "back": "Glucagon 1 to 5 mg, used to bypass the blocked receptor."
+  },
+  {
+    "id": 90,
+    "chapter": 6,
+    "front": "What is a biphasic reaction in anaphylaxis?",
+    "back": "A recurrence of symptoms hours after the initial event, which is why extended monitoring follows even apparent resolution."
+  },
+  {
+    "id": 91,
+    "chapter": 6,
+    "front": "What is the hallmark that distinguishes neurogenic shock from other shock states?",
+    "back": "The combination of hypotension with bradycardia and warm, dry, pink skin below the level of injury, following spinal cord injury at or above T6."
+  },
+  {
+    "id": 92,
+    "chapter": 6,
+    "front": "How is symptomatic bradycardia treated in neurogenic shock?",
+    "back": "Atropine 0.5 mg, with refractory bradycardia requiring transcutaneous or transvenous pacing; MAP is often targeted at 85 to 90 mmHg to support spinal cord perfusion."
+  },
+  {
+    "id": 93,
+    "chapter": 6,
+    "front": "How is neurogenic shock distinguished from spinal shock?",
+    "back": "Neurogenic shock is a hemodynamic event (hypotension with bradycardia from lost sympathetic tone); spinal shock is a neurologic event of transient loss of reflexes and flaccid paralysis below the injury."
+  },
+  {
+    "id": 94,
+    "chapter": 6,
+    "front": "What is autonomic dysreflexia and its immediate nursing intervention?",
+    "back": "A dangerous blood pressure surge with pounding headache and flushing above the lesion triggered by a noxious stimulus below it (often a distended bladder); the intervention is recognizing and removing the trigger, such as relieving a blocked catheter."
+  },
+  {
+    "id": 95,
+    "chapter": 6,
+    "front": "What are the signs of vasopressor extravasation and the immediate response?",
+    "back": "Blanching, coolness, pallor, swelling, pain, or loss of infusion at the site; stop the infusion immediately, leave the catheter to aspirate residual drug, and inject phentolamine around the area."
+  },
+  {
+    "id": 96,
+    "chapter": 7,
+    "front": "What distinguishes cardiogenic from obstructive shock?",
+    "back": "In cardiogenic shock the heart muscle itself fails to eject despite adequate filling; in obstructive shock the heart and volume are intact but a mechanical barrier prevents filling or ejection."
+  },
+  {
+    "id": 97,
+    "chapter": 7,
+    "front": "What is the hemodynamic fingerprint of cardiogenic shock?",
+    "back": "Cardiac index below roughly 2.2 L/min/m2 with high filling pressures (pulmonary capillary wedge pressure above 15 mmHg), separating it from the low filling pressures of hypovolemia."
+  },
+  {
+    "id": 98,
+    "chapter": 7,
+    "front": "What is the most important intervention when cardiogenic shock complicates myocardial infarction?",
+    "back": "Rapid reperfusion of the occluded coronary artery, most often by emergent percutaneous coronary intervention, because time to reperfusion determines myocardium salvaged."
+  },
+  {
+    "id": 99,
+    "chapter": 7,
+    "front": "What is the dose range and effect of dobutamine in cardiogenic shock?",
+    "back": "Titrated from 2 to 20 micrograms per kilogram per minute; it increases contractility and mildly vasodilates but can drop blood pressure and provoke tachyarrhythmia."
+  },
+  {
+    "id": 100,
+    "chapter": 7,
+    "front": "How does the intra-aortic balloon pump support the heart?",
+    "back": "It inflates in diastole to augment coronary perfusion and deflates in systole to reduce afterload, providing modest support."
+  },
+  {
+    "id": 101,
+    "chapter": 7,
+    "front": "What is the Impella device and what complication does its mechanical shear cause?",
+    "back": "An axial-flow pump seated across the aortic valve that pulls blood from the left ventricle into the aorta; its shear causes hemolysis detected by rising plasma free hemoglobin, falling haptoglobin, and tea-colored urine."
+  },
+  {
+    "id": 102,
+    "chapter": 7,
+    "front": "What is differential hypoxia (Harlequin syndrome) in venoarterial ECMO?",
+    "back": "Poorly oxygenated blood from a recovering native heart reaches the upper body while the circuit perfuses the lower; the nurse samples arterial blood from the right arm to monitor cerebral and coronary oxygenation."
+  },
+  {
+    "id": 103,
+    "chapter": 7,
+    "front": "What is Beck triad and what does it indicate?",
+    "back": "Hypotension, muffled heart sounds, and distended neck veins, indicating cardiac tamponade; it is specific but insensitive and often incomplete."
+  },
+  {
+    "id": 104,
+    "chapter": 7,
+    "front": "What is pulsus paradoxus and why is it a reliable tamponade clue?",
+    "back": "An exaggerated fall in systolic blood pressure of more than 10 mmHg during inspiration, detectable on the arterial waveform as a respiratory swing."
+  },
+  {
+    "id": 105,
+    "chapter": 7,
+    "front": "What is the definitive treatment for cardiac tamponade?",
+    "back": "Removal of the fluid by pericardiocentesis or surgical drainage; cautious fluids and vasopressors only temporize until drainage."
+  },
+  {
+    "id": 106,
+    "chapter": 7,
+    "front": "What are the signs of tension pneumothorax?",
+    "back": "Severe respiratory distress, absent breath sounds and hyperresonance on the affected side, tracheal deviation away (late), distended neck veins, hypotension, and suddenly climbing airway pressures in a ventilated patient."
+  },
+  {
+    "id": 107,
+    "chapter": 7,
+    "front": "What is the immediate treatment for tension pneumothorax?",
+    "back": "Needle decompression with a large-bore catheter, increasingly at the fifth intercostal space anterior axillary line, followed by definitive chest tube placement; it is a clinical diagnosis not awaiting imaging."
+  },
+  {
+    "id": 108,
+    "chapter": 7,
+    "front": "What defines massive (high-risk) pulmonary embolism and its definitive therapy?",
+    "back": "Sustained hypotension or the need for vasopressors; definitive therapy is systemic thrombolysis with alteplase, typically 100 mg over 2 hours, when there is no major contraindication."
+  },
+  {
+    "id": 109,
+    "chapter": 7,
+    "front": "Why is aggressive fluid loading harmful in massive pulmonary embolism?",
+    "back": "The already distended, volume-intolerant right ventricle worsens its septal bowing into the left ventricle; instead use limited fluid, norepinephrine for coronary perfusion, and inhaled pulmonary vasodilators."
+  },
+  {
+    "id": 110,
+    "chapter": 7,
+    "front": "Why is intubation especially perilous in massive pulmonary embolism?",
+    "back": "Loss of sympathetic drive on induction, the rise in intrathoracic pressure from positive pressure, and any hypotension can tip the strained right ventricle into arrest, so vasopressor support runs before induction."
+  },
+  {
+    "id": 111,
+    "chapter": 8,
+    "front": "What three questions determine the decision to intubate?",
+    "back": "Can the patient maintain and protect the airway? Is oxygenation or ventilation failing? And what is the anticipated clinical course?"
+  },
+  {
+    "id": 112,
+    "chapter": 8,
+    "front": "What does the LEMON airway assessment evaluate?",
+    "back": "Look externally, Evaluate the 3-3-2 rule, Mallampati class, Obstruction, and Neck mobility, predicting a difficult laryngoscopy."
+  },
+  {
+    "id": 113,
+    "chapter": 8,
+    "front": "What do the MOANS factors predict?",
+    "back": "Difficult bag-mask ventilation: Mask seal problem, Obesity or obstruction, Age, No teeth, and Stiff lungs."
+  },
+  {
+    "id": 114,
+    "chapter": 8,
+    "front": "How is preoxygenation performed before intubation?",
+    "back": "Three to five minutes of high-flow oxygen by tight non-rebreather, or eight vital-capacity breaths in the cooperative patient, to extend safe apnea time."
+  },
+  {
+    "id": 115,
+    "chapter": 8,
+    "front": "What is apneic oxygenation?",
+    "back": "Delivering oxygen by nasal cannula at 15 liters per minute throughout the apneic period to meaningfully prolong safe time; now routine."
+  },
+  {
+    "id": 116,
+    "chapter": 8,
+    "front": "What is the etomidate induction dose and why is it favored in instability?",
+    "back": "0.3 mg/kg; it is relatively cardiovascular neutral, though it transiently suppresses adrenal cortisol production."
+  },
+  {
+    "id": 117,
+    "chapter": 8,
+    "front": "What is the ketamine induction dose and its hemodynamic advantage?",
+    "back": "1 to 2 mg/kg; it provides sedation with preserved or increased blood pressure through sympathetic stimulation and bronchodilation, attractive in shock and reactive airways."
+  },
+  {
+    "id": 118,
+    "chapter": 8,
+    "front": "What is the succinylcholine RSI dose and its key contraindications?",
+    "back": "1 to 1.5 mg/kg; contraindicated where it can provoke hyperkalemia, including burns or crush injury more than a few days old, denervation or stroke, prolonged immobility, and known hyperkalemia, and it can trigger malignant hyperthermia."
+  },
+  {
+    "id": 119,
+    "chapter": 8,
+    "front": "What is the rocuronium RSI dose and how is it reversed?",
+    "back": "1.2 mg/kg; reversed with sugammadex. It has a far better safety profile than succinylcholine but a longer duration."
+  },
+  {
+    "id": 120,
+    "chapter": 8,
+    "front": "What is the gold standard for confirming endotracheal tube placement?",
+    "back": "Waveform capnography showing a sustained carbon dioxide tracing across several breaths, checked on every intubation; a flat waveform signals an esophageal tube until proven otherwise."
+  },
+  {
+    "id": 121,
+    "chapter": 8,
+    "front": "What is the cannot intubate, cannot oxygenate scenario and its mandated action?",
+    "back": "Failure of intubation, bag-mask, and supraglottic airway to oxygenate; it mandates an emergency surgical cricothyrotomy without further delay."
+  },
+  {
+    "id": 122,
+    "chapter": 8,
+    "front": "What cuff pressure range is maintained on an endotracheal tube?",
+    "back": "Roughly 20 to 30 centimeters of water, high enough to seal against aspiration but low enough to spare tracheal mucosa from pressure injury."
+  },
+  {
+    "id": 123,
+    "chapter": 8,
+    "front": "What does the DOPE mnemonic structure for a deteriorating ventilated patient?",
+    "back": "Displacement of the tube, Obstruction, Pneumothorax, and Equipment failure; disconnecting the patient and bagging by hand distinguishes a patient from a machine problem."
+  },
+  {
+    "id": 124,
+    "chapter": 8,
+    "front": "Why must post-intubation sedation begin immediately?",
+    "back": "A paralytic that outlasts sedation leaves a patient awake and paralyzed, a feared and preventable harm; an analgesia-first approach with fentanyl plus propofol or dexmedetomidine is titrated to a sedation scale."
+  },
+  {
+    "id": 125,
+    "chapter": 8,
+    "front": "Why is post-intubation hypotension common, and how is it treated?",
+    "back": "Positive pressure reduces venous return and induction agents vasodilate; treated with fluid, vasopressors, or reduced ventilator pressures, with a push-dose vasopressor ready."
+  },
+  {
+    "id": 126,
+    "chapter": 9,
+    "front": "Why does positive pressure ventilation reduce cardiac output?",
+    "back": "It raises mean intrathoracic pressure, which reduces venous return to the right heart, lowering cardiac output, particularly in the hypovolemic patient and especially right after intubation."
+  },
+  {
+    "id": 127,
+    "chapter": 9,
+    "front": "What three variables define every mechanical breath?",
+    "back": "What triggers it (patient effort or time), what limits it (target pressure or flow), and what cycles it to exhalation (set volume, time, or flow)."
+  },
+  {
+    "id": 128,
+    "chapter": 9,
+    "front": "What is assist-control (AC) ventilation and its main risk?",
+    "back": "Every breath delivers full set support, guaranteeing minimum minute ventilation; its risk is breath stacking and auto-PEEP in a rapidly triggering tachypneic patient."
+  },
+  {
+    "id": 129,
+    "chapter": 9,
+    "front": "What oxygen saturation range guides FiO2 titration, and why wean promptly?",
+    "back": "92 to 96 percent in most patients; prolonged FiO2 above 0.60 risks absorption atelectasis and oxygen toxicity."
+  },
+  {
+    "id": 130,
+    "chapter": 9,
+    "front": "What is the typical PEEP range and its hemodynamic risk?",
+    "back": "5 to 15 cm H2O; higher PEEP improves oxygenation but raises intrathoracic pressure and can compromise venous return, so blood pressure and CVP are watched as it is escalated."
+  },
+  {
+    "id": 131,
+    "chapter": 9,
+    "front": "Why is tidal volume set against ideal (predicted) body weight rather than actual weight?",
+    "back": "Lung size tracks height, not adipose tissue, so two patients of identical weight but different heights need different tidal volumes."
+  },
+  {
+    "id": 132,
+    "chapter": 9,
+    "front": "What does a rising peak pressure with a stable plateau pressure indicate?",
+    "back": "A resistance problem such as bronchospasm, secretions, a kinked tube, or the patient biting the tube."
+  },
+  {
+    "id": 133,
+    "chapter": 9,
+    "front": "What does a rising peak pressure with a rising plateau pressure indicate?",
+    "back": "Falling compliance, such as worsening edema, pneumothorax, atelectasis, or abdominal distension."
+  },
+  {
+    "id": 134,
+    "chapter": 9,
+    "front": "What are the core lung-protective ventilation targets?",
+    "back": "Tidal volume of 6 mL/kg predicted body weight (as low as 4), plateau pressure at or below 30 cm H2O, driving pressure below 15 cm H2O, and permissive hypercapnia tolerating pH down to about 7.20 to 7.25."
+  },
+  {
+    "id": 135,
+    "chapter": 9,
+    "front": "What is driving pressure and what target improves survival?",
+    "back": "The difference between plateau pressure and PEEP; keeping it below about 15 cm H2O is associated with better survival and reflects strain on aerated lung."
+  },
+  {
+    "id": 136,
+    "chapter": 9,
+    "front": "Why are benzodiazepines avoided for sedation when possible?",
+    "back": "They provoke and prolong delirium; sedation is titrated to a light target such as RASS 0 to -1 using validated tools, with an analgesia-first approach."
+  },
+  {
+    "id": 137,
+    "chapter": 9,
+    "front": "What elements make up the ventilator-associated pneumonia prevention bundle?",
+    "back": "Head of bed elevated 30 to 45 degrees, daily oral care with chlorhexidine, subglottic suctioning, daily readiness-to-extubate assessment, and peptic ulcer and venous thromboembolism prophylaxis."
+  },
+  {
+    "id": 138,
+    "chapter": 9,
+    "front": "What criteria signal readiness for a spontaneous breathing trial?",
+    "back": "Improving underlying cause, adequate oxygenation on FiO2 at or below 0.40 and PEEP at or below 5 to 8 cm H2O, stable hemodynamics without escalating vasopressors, and ability to initiate breaths."
+  },
+  {
+    "id": 139,
+    "chapter": 9,
+    "front": "What rapid shallow breathing index value predicts weaning success?",
+    "back": "A value below 105, calculated as respiratory rate divided by tidal volume in liters; a value of 150 (rate 60 over 0.4 L tidal volume) predicts failure."
+  },
+  {
+    "id": 140,
+    "chapter": 9,
+    "front": "How is post-extubation stridor treated?",
+    "back": "Nebulized racemic epinephrine and corticosteroids; it is a high-pitched inspiratory sound from glottic edema."
+  },
+  {
+    "id": 141,
+    "chapter": 9,
+    "front": "What is kept at the bedside for a new tracheostomy and why?",
+    "back": "The obturator and a spare tube of the same and a smaller size, because accidental decannulation before the tract matures is an emergency that may require oral reintubation."
+  },
+  {
+    "id": 142,
+    "chapter": 10,
+    "front": "How is hypoxemic (type I) respiratory failure defined?",
+    "back": "A PaO2 below 60 mmHg despite supplemental oxygen, reflecting a problem at the alveolar-capillary interface."
+  },
+  {
+    "id": 143,
+    "chapter": 10,
+    "front": "How is hypercapnic (type II) respiratory failure defined?",
+    "back": "A PaCO2 above 50 mmHg with an accompanying acidosis, reflecting a failure of ventilation."
+  },
+  {
+    "id": 144,
+    "chapter": 10,
+    "front": "What is the hallmark of shunt physiology?",
+    "back": "Refractory hypoxemia: turning FiO2 to 1.0 barely moves the saturation, pointing toward ARDS and the need for PEEP and recruitment rather than more oxygen."
+  },
+  {
+    "id": 145,
+    "chapter": 10,
+    "front": "How do the Berlin criteria grade ARDS severity by PaO2-to-FiO2 ratio?",
+    "back": "Mild at 200 to 300, moderate at 100 to 200, and severe below 100, with PEEP of at least 5 cm H2O applied."
+  },
+  {
+    "id": 146,
+    "chapter": 10,
+    "front": "What is the baby lung concept in ARDS?",
+    "back": "The aerated lung is so reduced it may equal the functional volume of a small child, so normal tidal volumes overdistend and injure the remaining healthy tissue."
+  },
+  {
+    "id": 147,
+    "chapter": 10,
+    "front": "How does ARDS differ from cardiogenic pulmonary edema in mechanism?",
+    "back": "ARDS arises from a leaky capillary membrane (permeability edema) and does not respond to diuresis, while cardiogenic edema arises from elevated hydrostatic pressure and responds to diuresis and afterload reduction."
+  },
+  {
+    "id": 148,
+    "chapter": 10,
+    "front": "Why does a saturation of 90 percent correspond to a PaO2 of about 60 mmHg?",
+    "back": "Because of the oxyhemoglobin dissociation curve; 90 percent sits on the steep part where small saturation drops reflect large drops in oxygen content."
+  },
+  {
+    "id": 149,
+    "chapter": 10,
+    "front": "When is high-flow nasal cannula used and what does it provide?",
+    "back": "First-line for many hypoxemic patients; it delivers heated humidified oxygen up to 60 L/min, provides small positive pressure, and washes out dead space."
+  },
+  {
+    "id": 150,
+    "chapter": 10,
+    "front": "For which conditions is noninvasive ventilation strongly indicated?",
+    "back": "Hypercapnic failure from COPD and cardiogenic pulmonary edema; a patient not improving within one to two hours should not have intubation delayed."
+  },
+  {
+    "id": 151,
+    "chapter": 10,
+    "front": "What is the proning protocol for moderate to severe ARDS?",
+    "back": "Prone positioning for 12 to 16 hours per day for a PaO2-to-FiO2 ratio below 150, recruiting dorsal lung and improving survival."
+  },
+  {
+    "id": 152,
+    "chapter": 10,
+    "front": "What are the catastrophic complications to guard against during a proning turn?",
+    "back": "Unplanned extubation and central line dislodgement, plus pressure injury to the face, chest, knees, and genitals, requiring repositioning every two hours and a dedicated airway person."
+  },
+  {
+    "id": 153,
+    "chapter": 10,
+    "front": "What neuromuscular blocker is used in severe ARDS and what monitoring is required?",
+    "back": "Cisatracurium for persistent dyssynchrony; the nurse ensures adequate analgesia and sedation, monitors depth with train-of-four targeting one to two twitches, and provides eye care and pressure injury prevention."
+  },
+  {
+    "id": 154,
+    "chapter": 10,
+    "front": "What is VV-ECMO and what does it accomplish in refractory hypoxemia?",
+    "back": "Venovenous extracorporeal membrane oxygenation drains venous blood, oxygenates and removes carbon dioxide across a membrane, and returns it venously, letting the lung rest while it heals; it buys time but does not treat the underlying disease."
+  },
+  {
+    "id": 155,
+    "chapter": 10,
+    "front": "What is acute cor pulmonale and what signs prompt suspicion?",
+    "back": "Right ventricular failure from high PEEP and ARDS strain reducing cardiac output; rising CVP, falling blood pressure, and worsening lactate in a proned high-PEEP patient prompt suspicion."
+  },
+  {
+    "id": 156,
+    "chapter": 10,
+    "front": "How is fluid managed in ARDS once shock has resolved?",
+    "back": "Conservatively, achieving a net even or negative balance, because a positive balance worsens permeability edema; tracked through meticulous intake, output, and daily weights."
+  },
+  {
+    "id": 157,
+    "chapter": 11,
+    "front": "What auscultation and onset patterns distinguish the major pulmonary emergencies?",
+    "back": "Wheezing throughout suggests airflow obstruction, absent sounds with hyperresonance suggests pneumothorax, and clear lungs in a hypoxic tachycardic patient suggests pulmonary embolism; sudden onset favors embolism or pneumothorax, gradual favors asthma or COPD."
+  },
+  {
+    "id": 158,
+    "chapter": 11,
+    "front": "What is the classic presentation of pulmonary embolism?",
+    "back": "Sudden dyspnea, pleuritic chest pain, tachycardia, and tachypnea, often with clear lungs, especially in an immobilized or postoperative patient (Virchow's triad of stasis, hypercoagulability, and endothelial injury)."
+  },
+  {
+    "id": 159,
+    "chapter": 11,
+    "front": "How is pulmonary embolism stratified by hemodynamic impact?",
+    "back": "Massive (high-risk) causes sustained hypotension; submassive (intermediate-risk) maintains blood pressure but shows right ventricular strain or elevated biomarkers; low-risk has neither."
+  },
+  {
+    "id": 160,
+    "chapter": 11,
+    "front": "What is the foundation of treatment for hemodynamically stable PE?",
+    "back": "Anticoagulation with heparin infusion titrated to a therapeutic aPTT, low-molecular-weight enoxaparin, or a direct oral anticoagulant, with monitoring for bleeding and heparin-induced thrombocytopenia."
+  },
+  {
+    "id": 161,
+    "chapter": 11,
+    "front": "Why is a normalizing PaCO2 ominous in a tiring asthmatic?",
+    "back": "Early in the attack the patient blows off CO2 and runs low; a level returning toward normal means the patient can no longer maintain hyperventilation and is near respiratory arrest."
+  },
+  {
+    "id": 162,
+    "chapter": 11,
+    "front": "What medications treat status asthmaticus?",
+    "back": "Continuous nebulized albuterol with ipratropium, systemic corticosteroids such as methylprednisolone 60 to 125 mg IV, and magnesium sulfate 2 grams IV over 20 minutes in severe cases."
+  },
+  {
+    "id": 163,
+    "chapter": 11,
+    "front": "How is sudden hypotension managed in a ventilated asthmatic with air trapping?",
+    "back": "Disconnect the ventilator briefly to allow full exhalation, because auto-PEEP and breath stacking raise intrathoracic pressure until cardiac output collapses."
+  },
+  {
+    "id": 164,
+    "chapter": 11,
+    "front": "What systemic effect of high-dose beta-agonists must the nurse monitor?",
+    "back": "Hypokalemia from potassium shifting into cells, plus tachycardia and tremor; lactate may also rise benignly from the beta-agonist itself rather than hypoperfusion."
+  },
+  {
+    "id": 165,
+    "chapter": 11,
+    "front": "What oxygen saturation target is used in COPD exacerbation and why?",
+    "back": "88 to 92 percent, deliberately lower, because over-oxygenating a chronic carbon dioxide retainer worsens ventilation-perfusion matching, blunts drive, and can cause narcosis."
+  },
+  {
+    "id": 166,
+    "chapter": 11,
+    "front": "What is the key intervention for COPD exacerbation with hypercapnic acidosis?",
+    "back": "Noninvasive ventilation with bilevel positive pressure, which offloads fatigued respiratory muscles, lowers carbon dioxide, and reduces the need for intubation."
+  },
+  {
+    "id": 167,
+    "chapter": 11,
+    "front": "What defines a tension pneumothorax and its immediate treatment?",
+    "back": "A one-way valve trapping air, producing distress, hypotension, distended neck veins, tracheal deviation away, and absent breath sounds; treated immediately with needle decompression at the second intercostal midclavicular or fifth intercostal anterior axillary line, then a chest tube."
+  },
+  {
+    "id": 168,
+    "chapter": 11,
+    "front": "What is tidaling in a chest tube water-seal system?",
+    "back": "The normal rise and fall of the water-seal column with respiration confirming patency; its cessation may mean lung re-expansion or, worrisomely, an obstructed or kinked tube."
+  },
+  {
+    "id": 169,
+    "chapter": 11,
+    "front": "What does continuous bubbling in the water-seal chamber signal?",
+    "back": "An air leak, meaning air is escaping the pleural space; the chest tube is never routinely clamped with an active leak because that can recreate a tension physiology."
+  },
+  {
+    "id": 170,
+    "chapter": 11,
+    "front": "What should the nurse do if a chest tube falls out?",
+    "back": "Cover the site with a dressing taped on three sides so air can escape but not be drawn back in, preventing recreation of the pneumothorax while the team responds."
+  },
+  {
+    "id": 171,
+    "chapter": 11,
+    "front": "What does prevention of deep vein thrombosis involve in critical care?",
+    "back": "Mechanical prophylaxis with sequential compression devices and pharmacologic prophylaxis with low-dose heparin or enoxaparin unless contraindicated, plus assessing the legs for unilateral swelling, warmth, and tenderness."
+  },
+  {
+    "id": 172,
+    "chapter": 12,
+    "front": "What is the unifying pathophysiology of acute coronary syndrome?",
+    "back": "Supply-demand mismatch from plaque rupture or erosion with overlying thrombus; ischemic cells die in a wavefront from endocardium outward over hours, so time is muscle."
+  },
+  {
+    "id": 173,
+    "chapter": 12,
+    "front": "How may women, older adults, and diabetics present atypically with ACS?",
+    "back": "With dyspnea, fatigue, epigastric discomfort, or simply weakness; a diabetic with autonomic neuropathy may infarct silently, so unexplained dyspnea in an at-risk patient warrants an immediate ECG."
+  },
+  {
+    "id": 174,
+    "chapter": 12,
+    "front": "When is supplemental oxygen given in suspected ACS?",
+    "back": "Only if saturation is below about 90 percent, because routine oxygen in the normoxic patient confers no benefit and may cause harm through coronary vasoconstriction."
+  },
+  {
+    "id": 175,
+    "chapter": 12,
+    "front": "What ST-segment elevation defines STEMI?",
+    "back": "At least 1 mm in two contiguous limb leads or 2 mm in contiguous precordial leads; a new left bundle branch block in an ischemic presentation is a STEMI equivalent."
+  },
+  {
+    "id": 176,
+    "chapter": 12,
+    "front": "Which leads localize an inferior infarct and what complications does it carry?",
+    "back": "Leads II, III, and aVF, usually from the right coronary artery; these patients are prone to bradycardia, heart block, and right ventricular involvement making them preload-dependent and nitrate-sensitive."
+  },
+  {
+    "id": 177,
+    "chapter": 12,
+    "front": "Why obtain right-sided leads before giving nitroglycerin in inferior infarct?",
+    "back": "To detect right ventricular infarction; the failing right ventricle depends on preload, so the venodilation from a single nitroglycerin dose can cause catastrophic hypotension."
+  },
+  {
+    "id": 178,
+    "chapter": 12,
+    "front": "How is cardiac troponin interpreted in ACS?",
+    "back": "As a trend with serial sampling (presentation and again at one to three hours), watching for a rising and falling pattern; a single value neither confirms nor excludes infarction, and STEMI proceeds to reperfusion on ECG alone."
+  },
+  {
+    "id": 179,
+    "chapter": 12,
+    "front": "What is the door-to-balloon and door-to-needle time goal in STEMI?",
+    "back": "Primary PCI within a door-to-balloon time of 90 minutes; when PCI is unavailable, fibrinolytics such as tenecteplase within a door-to-needle time of 30 minutes."
+  },
+  {
+    "id": 180,
+    "chapter": 12,
+    "front": "What is the aspirin dose and route in ACS, and why chewed?",
+    "back": "162 to 325 mg chewed and given immediately to all without contraindication, because chewing speeds absorption."
+  },
+  {
+    "id": 181,
+    "chapter": 12,
+    "front": "Why must the second antiplatelet agent not be stopped prematurely after stenting?",
+    "back": "Early discontinuation of the P2Y12 inhibitor risks catastrophic stent thrombosis."
+  },
+  {
+    "id": 182,
+    "chapter": 12,
+    "front": "What is accelerated idioventricular rhythm after reperfusion?",
+    "back": "A benign reperfusion arrhythmia that often signals successful reopening of the artery; the nurse also watches for dangerous ventricular tachycardia."
+  },
+  {
+    "id": 183,
+    "chapter": 12,
+    "front": "How is a hypertensive emergency distinguished from hypertensive urgency?",
+    "back": "By the presence of acute target-organ damage (encephalopathy, hemorrhage, heart failure, ischemia, kidney injury, or dissection), not the absolute number; urgency is severe elevation without organ damage."
+  },
+  {
+    "id": 184,
+    "chapter": 12,
+    "front": "How much should blood pressure be lowered in the first hour of a hypertensive emergency?",
+    "back": "By no more than about 25 percent, using titratable agents such as nicardipine, clevidipine, or labetalol, except in specific scenarios like aortic dissection."
+  },
+  {
+    "id": 185,
+    "chapter": 12,
+    "front": "What is the hallmark of acute aortic dissection?",
+    "back": "Sudden, severe tearing or ripping chest or back pain, often the worst of the patient's life and migrating, with a pulse or blood pressure differential between the arms."
+  },
+  {
+    "id": 186,
+    "chapter": 12,
+    "front": "What are the hemodynamic targets in aortic dissection and the correct drug sequence?",
+    "back": "Lower heart rate first with IV beta-blocker such as esmolol to near 60 bpm, then reduce systolic to roughly 100 to 120 mmHg; a vasodilator alone provokes reflex tachycardia that increases shear stress."
+  },
+  {
+    "id": 187,
+    "chapter": 12,
+    "front": "What distinguishes Stanford type A from type B dissection?",
+    "back": "Type A involves the ascending aorta and is a surgical emergency threatening coronaries, aortic valve, and pericardium; type B spares the ascending aorta and is often managed medically unless complications intervene."
+  },
+  {
+    "id": 188,
+    "chapter": 13,
+    "front": "What five questions structure systematic rhythm interpretation?",
+    "back": "Is there a rate and is it fast or slow? Is the rhythm regular? Is there a P wave for every QRS? Is the PR interval normal and constant? Is the QRS narrow or wide?"
+  },
+  {
+    "id": 189,
+    "chapter": 13,
+    "front": "What corrected QT (QTc) value markedly raises torsades risk, and which drugs prompt daily monitoring?",
+    "back": "A QTc above 500 milliseconds; monitor daily in patients on amiodarone, haloperidol, methadone, fluoroquinolones, or ondansetron."
+  },
+  {
+    "id": 190,
+    "chapter": 13,
+    "front": "What ECG progression does hyperkalemia produce, and how is it treated?",
+    "back": "Peaked T waves, widening QRS, flattened P wave, and a sine-wave pattern preceding asystole; treated with calcium to stabilize the myocardium, insulin and dextrose to shift potassium, and definitive removal."
+  },
+  {
+    "id": 191,
+    "chapter": 13,
+    "front": "What distinguishes Mobitz I from Mobitz II second-degree AV block?",
+    "back": "Mobitz I shows progressive PR lengthening until a beat drops (usually stable, AV nodal); Mobitz II shows constant PR with sudden non-conducted P waves (unstable, infranodal, often progressing to complete block)."
+  },
+  {
+    "id": 192,
+    "chapter": 13,
+    "front": "What is the atropine regimen for symptomatic bradycardia?",
+    "back": "Atropine 1 mg IV repeated every three to five minutes to a maximum of 3 mg; it is unlikely to help in Mobitz II or complete heart block, so prepare early for pacing or a dopamine or epinephrine infusion."
+  },
+  {
+    "id": 193,
+    "chapter": 13,
+    "front": "How are electrical and mechanical capture confirmed during transcutaneous pacing?",
+    "back": "Electrical capture by a pacer spike followed by a wide QRS; mechanical capture by a matching palpable pulse, never trusting the monitor alone, with sedation and analgesia because pacing is painful."
+  },
+  {
+    "id": 194,
+    "chapter": 13,
+    "front": "How is stable narrow-complex regular tachycardia treated?",
+    "back": "Vagal maneuvers first, then adenosine 6 mg by rapid IV push with a 20 mL saline flush, escalating to 12 mg; it must be pushed fast because its half-life is under ten seconds."
+  },
+  {
+    "id": 195,
+    "chapter": 13,
+    "front": "How is atrial fibrillation with rapid ventricular response rate-controlled?",
+    "back": "Diltiazem 0.25 mg/kg IV over two minutes or metoprolol 5 mg increments; amiodarone may be preferred in low ejection fraction patients."
+  },
+  {
+    "id": 196,
+    "chapter": 13,
+    "front": "What energy is used for synchronized cardioversion of various rhythms?",
+    "back": "Narrow regular rhythms at 50 to 100 joules, atrial fibrillation at 120 to 200 joules biphasic, and unstable monomorphic VT at 100 joules; the shock is synced to the R wave to avoid the T wave."
+  },
+  {
+    "id": 197,
+    "chapter": 13,
+    "front": "How is torsades de pointes treated?",
+    "back": "Polymorphic VT with a long QT is treated with IV magnesium sulfate 1 to 2 grams and correction of the precipitating cause."
+  },
+  {
+    "id": 198,
+    "chapter": 13,
+    "front": "What are the Hs and Ts of reversible cardiac arrest causes?",
+    "back": "Hypovolemia, hypoxia, hydrogen ion (acidosis), hypo- or hyperkalemia, hypothermia, tension pneumothorax, tamponade, toxins, coronary thrombosis, and pulmonary thrombosis."
+  },
+  {
+    "id": 199,
+    "chapter": 13,
+    "front": "What defines high-quality chest compressions?",
+    "back": "A rate of 100 to 120 per minute, depth of at least 2 inches (5 cm) but no more than 2.4 inches (6 cm), full chest recoil, minimal interruptions, and a compression fraction above 60 percent."
+  },
+  {
+    "id": 200,
+    "chapter": 13,
+    "front": "What end-tidal CO2 values guide CPR?",
+    "back": "A value below 10 mmHg suggests inadequate compressions; a sudden rise toward 35 to 40 mmHg often signals return of spontaneous circulation."
+  },
+  {
+    "id": 201,
+    "chapter": 13,
+    "front": "What is the epinephrine and amiodarone dosing in cardiac arrest?",
+    "back": "Epinephrine 1 mg every three to five minutes; amiodarone 300 mg as the first antiarrhythmic for refractory VF or pulseless VT with a 150 mg second dose."
+  },
+  {
+    "id": 202,
+    "chapter": 13,
+    "front": "What are failure to capture and failure to sense in pacing?",
+    "back": "Failure to capture is a pacer spike not followed by a complex, corrected by increasing output or repositioning; failure to sense (undersensing) delivers spikes inappropriately and risks inducing dysrhythmia."
+  },
+  {
+    "id": 203,
+    "chapter": 13,
+    "front": "What chronic toxicities of amiodarone does the nurse monitor over time?",
+    "back": "Pulmonary fibrosis, thyroid dysfunction, hepatic injury, and corneal and skin changes, alongside acute bradycardia, hypotension during loading, and QT prolongation; it is infused through a central line when possible."
+  },
+  {
+    "id": 204,
+    "chapter": 14,
+    "front": "How are HFrEF and HFpEF distinguished?",
+    "back": "HFrEF is an ejection fraction at or below 40 percent reflecting impaired contractility; HFpEF reflects a stiff, poorly relaxing ventricle that fills inadequately despite normal contraction."
+  },
+  {
+    "id": 205,
+    "chapter": 14,
+    "front": "What does the warm/cold and wet/dry framework classify in heart failure?",
+    "back": "Perfusion (warm vs cold) and congestion (wet vs dry); warm and wet is treated with diuresis and vasodilation, cold and wet signals cardiogenic shock needing inotropes."
+  },
+  {
+    "id": 206,
+    "chapter": 14,
+    "front": "What is the earliest and most sensitive sign of fluid overload in heart failure?",
+    "back": "Weight gain, which is why daily weights at the same time on the same scale remain a cornerstone of monitoring."
+  },
+  {
+    "id": 207,
+    "chapter": 14,
+    "front": "How does BNP help diagnose acute decompensated heart failure?",
+    "back": "BNP or NT-proBNP rises with ventricular wall stretch; a BNP below 100 pg/mL makes decompensated failure unlikely, while values in the hundreds or thousands support it."
+  },
+  {
+    "id": 208,
+    "chapter": 14,
+    "front": "What is the pharmacologic mainstay of acute decompensated heart failure?",
+    "back": "The loop diuretic furosemide, given IV at a dose equal to or greater than the total daily oral dose (often 40 to 80 mg), plus vasodilators like nitroglycerin started around 5 to 10 mcg/min."
+  },
+  {
+    "id": 209,
+    "chapter": 14,
+    "front": "What are the four pillars of guideline-directed medical therapy for HFrEF?",
+    "back": "An ARNI or ACE inhibitor, a beta-blocker, a mineralocorticoid receptor antagonist such as spironolactone, and an SGLT2 inhibitor such as dapagliflozin."
+  },
+  {
+    "id": 210,
+    "chapter": 14,
+    "front": "When are beta-blockers started or uptitrated in heart failure?",
+    "back": "Only when the patient is euvolemic and not in acute decompensation, with blood pressure and potassium monitored and the benefit accruing over weeks."
+  },
+  {
+    "id": 211,
+    "chapter": 14,
+    "front": "What inotropes support contractility in cardiogenic shock from heart failure?",
+    "back": "Dobutamine titrated 2 to 20 mcg/kg/min or milrinone (which reduces afterload but accumulates in renal failure); norepinephrine is preferred when vasoconstriction is needed for perfusion pressure."
+  },
+  {
+    "id": 212,
+    "chapter": 14,
+    "front": "Why are vasodilators and diuretics used cautiously in aortic stenosis and hypertrophic cardiomyopathy?",
+    "back": "Aortic stenosis patients tolerate hypotension and tachycardia poorly, and hypertrophic cardiomyopathy has dynamic outflow obstruction worsened by reduced preload, so aggressive preload reduction can be dangerous."
+  },
+  {
+    "id": 213,
+    "chapter": 14,
+    "front": "Why may an LVAD patient have no palpable pulse, and how is blood pressure measured?",
+    "back": "Flow is continuous rather than pulsatile, so many have no palpable pulse and an unreliable cuff pressure, requiring a Doppler-derived mean arterial pressure."
+  },
+  {
+    "id": 214,
+    "chapter": 14,
+    "front": "What are the four components of post-cardiac-arrest syndrome?",
+    "back": "Anoxic brain injury, post-arrest myocardial dysfunction, the systemic ischemia-reperfusion response resembling sepsis, and the persistent precipitating pathology."
+  },
+  {
+    "id": 215,
+    "chapter": 14,
+    "front": "What are the oxygenation and ventilation goals after cardiac arrest?",
+    "back": "Targeting an oxygen saturation of 92 to 98 percent to avoid both hypoxemia and hyperoxia, and maintaining normocapnia because both hypocapnia and hypercapnia harm the injured brain."
+  },
+  {
+    "id": 216,
+    "chapter": 14,
+    "front": "What temperature range and duration define targeted temperature management?",
+    "back": "A constant target between 32 and 37.5 degrees Celsius with active fever prevention for at least 72 hours in comatose survivors of arrest, rewarming at roughly 0.25 to 0.5 degrees per hour."
+  },
+  {
+    "id": 217,
+    "chapter": 14,
+    "front": "What complications does the nurse monitor during targeted temperature management?",
+    "back": "Shivering (raises metabolic demand), hypokalemia, hypomagnesemia, and hypophosphatemia during cooling with rebound hyperkalemia during rewarming, expected bradycardia, hyperglycemia from insulin resistance, and skin integrity."
+  },
+  {
+    "id": 218,
+    "chapter": 14,
+    "front": "Why is neuroprognostication delayed after cardiac arrest?",
+    "back": "Generally at least 72 hours after normothermia is restored and sedation has cleared, using multimodal evaluation, because early assessment is unreliable and no single finding decides prognosis in isolation."
+  },
+  {
+    "id": 219,
+    "chapter": 15,
+    "front": "Why is level of consciousness the earliest and most important neurologic indicator?",
+    "back": "It is the most sensitive sign of cerebral perfusion and global physiologic status; new restlessness, subtle confusion, or increasing drowsiness can be the first herald of rising ICP or expanding hemorrhage."
+  },
+  {
+    "id": 220,
+    "chapter": 15,
+    "front": "What Glasgow Coma Scale score generally defines coma and threatens the airway?",
+    "back": "A score of 8 or less, signaling a threatened airway requiring intubation; the nurse documents the component breakdown, not just the sum."
+  },
+  {
+    "id": 221,
+    "chapter": 15,
+    "front": "What does a unilaterally dilated, sluggish, or fixed pupil suggest?",
+    "back": "Compression of the third cranial nerve by a herniating temporal lobe, a neurosurgical emergency."
+  },
+  {
+    "id": 222,
+    "chapter": 15,
+    "front": "How do decorticate and decerebrate posturing differ in significance?",
+    "back": "Decorticate (arms flexed toward the core) indicates injury above the brainstem; decerebrate (arms rigidly extended) indicates deeper, more ominous brainstem injury, and progression from one to the other signals worsening."
+  },
+  {
+    "id": 223,
+    "chapter": 15,
+    "front": "What does the Monro-Kellie doctrine state?",
+    "back": "Because cranial volume is fixed (brain, blood, CSF), an increase in any component must be offset by a decrease in another or ICP will rise; once buffers are exhausted, small volume increases cause steep pressure rises."
+  },
+  {
+    "id": 224,
+    "chapter": 15,
+    "front": "What is the normal ICP and the threshold for treatment?",
+    "back": "Normal ICP is 5 to 15 mmHg in the adult; sustained pressures above 20 to 22 mmHg are treated because they reduce cerebral perfusion and risk herniation."
+  },
+  {
+    "id": 225,
+    "chapter": 15,
+    "front": "How is cerebral perfusion pressure (CPP) calculated and what is the target?",
+    "back": "CPP equals mean arterial pressure minus ICP; the recommended target is generally 60 to 70 mmHg."
+  },
+  {
+    "id": 226,
+    "chapter": 15,
+    "front": "What is Cushing's triad and what does it indicate?",
+    "back": "Hypertension with widening pulse pressure, bradycardia, and irregular respirations, a late sign of dangerously high ICP signaling that herniation may be imminent."
+  },
+  {
+    "id": 227,
+    "chapter": 15,
+    "front": "To what reference point is an external ventricular drain leveled?",
+    "back": "The foramen of Monro, commonly approximated at the tragus of the ear or external auditory canal; errors in leveling corrupt both the ICP reading and the volume drained."
+  },
+  {
+    "id": 228,
+    "chapter": 15,
+    "front": "What are the dangers of EVD overdrainage and underdrainage?",
+    "back": "Overdrainage can collapse the ventricles and tear bridging veins; underdrainage allows pressure to climb. The drain is clamped during repositioning and transport."
+  },
+  {
+    "id": 229,
+    "chapter": 15,
+    "front": "What are the first-tier nursing interventions for elevated ICP?",
+    "back": "Elevate the head of bed to 30 degrees and keep the head midline, avoid tight cervical ties, ensure normocapnia, treat fever aggressively, control pain and agitation, and cluster care to minimize noxious stimulation."
+  },
+  {
+    "id": 230,
+    "chapter": 15,
+    "front": "What is the mannitol dose and monitoring for osmotic therapy?",
+    "back": "0.25 to 1 gram/kg IV through a filter; monitor serum osmolality aiming below about 320 mOsm/kg, and replace volume to prevent hypovolemia and hypotension that compromise CPP."
+  },
+  {
+    "id": 231,
+    "chapter": 15,
+    "front": "When is hypertonic saline favored over mannitol?",
+    "back": "In the hypotensive or hypovolemic patient, because it raises serum sodium to draw fluid from the brain without causing diuresis; sodium is monitored, often targeting near 150 to 160 mEq/L per protocol."
+  },
+  {
+    "id": 232,
+    "chapter": 15,
+    "front": "When is brief hyperventilation used for elevated ICP and to what target?",
+    "back": "Only for impending herniation as a bridge to definitive care, targeting a PaCO2 near 30 to 35 mmHg; sustained use causes ischemia from vasoconstriction."
+  },
+  {
+    "id": 233,
+    "chapter": 15,
+    "front": "How are cytotoxic and vasogenic cerebral edema distinguished and treated?",
+    "back": "Cytotoxic edema is intracellular fluid from energy failure (ischemia); vasogenic edema is extracellular from blood-brain barrier breakdown (tumors, abscesses). Corticosteroids help vasogenic edema around tumors but not ischemic or traumatic edema."
+  },
+  {
+    "id": 234,
+    "chapter": 15,
+    "front": "How are SIADH and cerebral salt wasting distinguished and why does it matter?",
+    "back": "Both cause hyponatremia, but SIADH retains water (euvolemic/hypervolemic) while cerebral salt wasting depletes both sodium and volume (hypovolemic); their treatments differ, so the nurse trends sodium, urine output, and volume status."
+  },
+  {
+    "id": 235,
+    "chapter": 16,
+    "front": "What is the central principle of acute stroke management?",
+    "back": "Time is brain; roughly 1.9 million neurons die each minute a large-vessel occlusion goes untreated, so any sudden focal deficit is a time-critical emergency."
+  },
+  {
+    "id": 236,
+    "chapter": 16,
+    "front": "What proportion of strokes are ischemic versus hemorrhagic?",
+    "back": "About 87 percent are ischemic (thrombus or embolus obstructing an artery); the remainder are hemorrhagic from rupture of a vessel into or around the brain."
+  },
+  {
+    "id": 237,
+    "chapter": 16,
+    "front": "What does the BE-FAST mnemonic capture, and why is it important?",
+    "back": "Balance, Eyes, Face, Arm, Speech, and Time; it reminds clinicians that posterior circulation strokes can present with isolated dizziness, imbalance, or visual change rather than weakness."
+  },
+  {
+    "id": 238,
+    "chapter": 16,
+    "front": "What does the NIH Stroke Scale measure and what score suggests large-vessel occlusion?",
+    "back": "Neurologic deficit on a 0 to 42 scale across multiple domains; a score of roughly 6 or greater often suggests a large-vessel occlusion amenable to mechanical retrieval."
+  },
+  {
+    "id": 239,
+    "chapter": 16,
+    "front": "What is the time window and blood pressure requirement for IV alteplase in ischemic stroke?",
+    "back": "Within 4.5 hours of last known well, after lowering blood pressure below 185/110 mmHg with labetalol or a nicardipine infusion; tenecteplase is increasingly used as a single bolus alternative."
+  },
+  {
+    "id": 240,
+    "chapter": 16,
+    "front": "What is the blood pressure goal after thrombolysis for stroke?",
+    "back": "Below 180/105 mmHg for 24 hours, with neuro checks and vital signs typically every 15 minutes for the first two hours."
+  },
+  {
+    "id": 241,
+    "chapter": 16,
+    "front": "What signs suggest symptomatic intracranial hemorrhage after thrombolysis?",
+    "back": "Sudden severe headache, acute neurologic decline, rising blood pressure, or nausea and vomiting; the nurse stops the infusion, notifies the team, and prepares for emergent imaging and reversal."
+  },
+  {
+    "id": 242,
+    "chapter": 16,
+    "front": "What is the time window for mechanical thrombectomy in large-vessel occlusion?",
+    "back": "Up to 24 hours from last known well in selected patients when advanced perfusion imaging demonstrates salvageable tissue."
+  },
+  {
+    "id": 243,
+    "chapter": 16,
+    "front": "What blood pressure is permitted in an untreated ischemic stroke and why?",
+    "back": "Often up to 220/120 mmHg to maintain collateral flow to the penumbra, a deliberate strategy differing sharply from the tight control after thrombolysis or in hemorrhage."
+  },
+  {
+    "id": 244,
+    "chapter": 16,
+    "front": "What systolic blood pressure target guides intracerebral hemorrhage management?",
+    "back": "Lowering systolic toward near 140 mmHg in appropriate patients, achieved smoothly with nicardipine or clevidipine while avoiding precipitous drops; anticoagulation is reversed and hematoma expansion prevented."
+  },
+  {
+    "id": 245,
+    "chapter": 16,
+    "front": "What is the great nursing concern after a subarachnoid hemorrhage aneurysm is secured, and how is it managed?",
+    "back": "Cerebral vasospasm, a delayed vessel narrowing peaking between days 4 and 14; managed with euvolemia, blood pressure support, and nimodipine 60 mg enterally every four hours."
+  },
+  {
+    "id": 246,
+    "chapter": 16,
+    "front": "How is status epilepticus defined?",
+    "back": "A single seizure lasting 5 minutes or longer, or repeated seizures without recovery of consciousness between them; the longer it continues the more resistant to treatment it becomes."
+  },
+  {
+    "id": 247,
+    "chapter": 16,
+    "front": "What is first-line therapy for status epilepticus?",
+    "back": "A benzodiazepine: lorazepam 0.1 mg/kg IV up to 4 mg per dose, or intramuscular midazolam 10 mg when no line is available; full weight-based dosing is essential rather than timid underdosing."
+  },
+  {
+    "id": 248,
+    "chapter": 16,
+    "front": "What is the second-line and refractory therapy for status epilepticus?",
+    "back": "Second-line is an IV antiseizure medication such as levetiracetam, fosphenytoin, or valproate; refractory status requires continuous infusion of midazolam, propofol, or pentobarbital with intubation and EEG monitoring."
+  },
+  {
+    "id": 249,
+    "chapter": 16,
+    "front": "What forced vital capacity value signals impending respiratory failure in Guillain-Barre syndrome?",
+    "back": "A falling vital capacity toward 15 to 20 mL/kg signals impending failure and the need for intubation before a crisis; oxygen saturation often remains normal until collapse because the problem is ventilatory pump failure."
+  },
+  {
+    "id": 250,
+    "chapter": 16,
+    "front": "How is myasthenic crisis distinguished from cholinergic crisis?",
+    "back": "Myasthenic crisis is respiratory failure from severe weakness treated with immunotherapy and ventilatory support; cholinergic crisis is from excess anticholinesterase medication, producing weakness with excessive salivation, lacrimation, diarrhea, and small pupils."
+  },
+  {
+    "id": 251,
+    "chapter": 17,
+    "front": "What is the difference between primary and secondary brain injury in TBI?",
+    "back": "Primary injury is the mechanical disruption fixed at the moment of impact and cannot be reversed. Secondary injury unfolds over hours to days through a biochemical cascade worsened by hypoxia, hypotension, hypercarbia, fever, and glucose derangement, and it is preventable."
+  },
+  {
+    "id": 252,
+    "chapter": 17,
+    "front": "How is cerebral perfusion pressure (CPP) calculated and what is the target in severe TBI?",
+    "back": "CPP equals mean arterial pressure minus intracranial pressure (CPP = MAP minus ICP). The Brain Trauma Foundation recommends maintaining CPP between 60 and 70 mmHg in adults with severe TBI."
+  },
+  {
+    "id": 253,
+    "chapter": 17,
+    "front": "What is normal ICP and at what threshold is treatment generally initiated?",
+    "back": "Normal ICP is 7 to 15 mmHg in a supine adult. Treatment of intracranial hypertension is generally initiated when ICP exceeds 22 mmHg."
+  },
+  {
+    "id": 254,
+    "chapter": 17,
+    "front": "What does the Monro-Kellie doctrine state?",
+    "back": "Because the skull cannot expand, the total volume of brain parenchyma, blood, and cerebrospinal fluid must remain constant. When one component increases, another must decrease to compensate, and once reserves are exhausted ICP rises steeply and nonlinearly."
+  },
+  {
+    "id": 255,
+    "chapter": 17,
+    "front": "What are the three components and score ranges of the Glasgow Coma Scale?",
+    "back": "Eye opening (1 to 4), verbal response (1 to 5), and motor response (1 to 6), for a total of 3 to 15. Severe is GCS 3 to 8, moderate 9 to 12, and mild 13 to 15. The motor score carries the greatest prognostic weight."
+  },
+  {
+    "id": 256,
+    "chapter": 17,
+    "front": "What does a unilaterally dilated, fixed pupil suggest in a brain-injured patient?",
+    "back": "It suggests compression of the third cranial nerve by an expanding mass on that side, classically from uncal (transtentorial) herniation. It is a nursing emergency requiring immediate escalation."
+  },
+  {
+    "id": 257,
+    "chapter": 17,
+    "front": "What is the Cushing triad and what does it signify?",
+    "back": "Widening pulse pressure with systolic hypertension, reflex bradycardia, and irregular or depressed respirations. It is a late and ominous sign of critically raised ICP signaling that herniation is imminent or underway."
+  },
+  {
+    "id": 258,
+    "chapter": 17,
+    "front": "Describe uncal (transtentorial) herniation and its early signs.",
+    "back": "The medial temporal lobe pushes through the tentorial notch, compressing the third cranial nerve and producing an ipsilateral fixed, dilated pupil, followed by contralateral hemiparesis and declining consciousness."
+  },
+  {
+    "id": 259,
+    "chapter": 17,
+    "front": "What are the carbon dioxide and oxygen targets for the intubated TBI patient?",
+    "back": "Maintain normoxia and normocapnia: oxygen saturation at or above 94 percent and arterial carbon dioxide between 35 and 45 mmHg. Prophylactic hyperventilation is avoided except as a brief temporizing measure for acute herniation (PaCO2 roughly 30 to 35 mmHg)."
+  },
+  {
+    "id": 260,
+    "chapter": 17,
+    "front": "What hemodynamic and positioning targets are used for neuroprotection in TBI?",
+    "back": "Maintain systolic blood pressure at or above 110 mmHg (100 mmHg in older adults) with isotonic saline, elevate the head of the bed to 30 degrees, keep the head and neck midline, and avoid jugular venous outflow obstruction."
+  },
+  {
+    "id": 261,
+    "chapter": 17,
+    "front": "What are the two main hyperosmolar agents for intracranial hypertension and key nursing points?",
+    "back": "Hypertonic saline (3 percent, up to 23.4 percent for herniation) and mannitol (bolus 0.25 to 1 gram per kilogram). Monitor serum osmolality (held below about 320 mOsm/kg), renal function, and watch for hypovolemia and hypotension with mannitol."
+  },
+  {
+    "id": 262,
+    "chapter": 17,
+    "front": "What is the classic presentation of an epidural hematoma?",
+    "back": "Arterial bleeding (often middle meningeal artery after a temporal skull fracture) producing brief loss of consciousness, a lucid interval of apparent recovery, then rapid deterioration as the hematoma expands."
+  },
+  {
+    "id": 263,
+    "chapter": 17,
+    "front": "How are anticoagulants reversed in the brain-injured patient?",
+    "back": "Warfarin with prothrombin complex concentrate and vitamin K, dabigatran with idarucizumab, and factor Xa inhibitors (apixaban, rivaroxaban) with andexanet alfa or PCC. Antiplatelet dysfunction may prompt desmopressin."
+  },
+  {
+    "id": 264,
+    "chapter": 17,
+    "front": "Distinguish cerebral salt wasting, SIADH, and diabetes insipidus after TBI.",
+    "back": "Cerebral salt wasting causes hyponatremia with volume depletion (treat with sodium and volume). SIADH causes hyponatremia with normal or expanded volume (treat with fluid restriction). Diabetes insipidus causes large dilute urine with rising sodium and osmolality (treat with desmopressin)."
+  },
+  {
+    "id": 265,
+    "chapter": 17,
+    "front": "What is the difference between decorticate and decerebrate posturing?",
+    "back": "Decorticate is flexor posturing with arms drawn toward the core. Decerebrate is extensor posturing with arms rigidly extended, indicating deeper brainstem involvement and a worse prognosis."
+  },
+  {
+    "id": 266,
+    "chapter": 17,
+    "front": "What seizure prophylaxis is used after severe TBI?",
+    "back": "Prophylactic levetiracetam or phenytoin is commonly given for the first seven days. Nonconvulsive seizures may require continuous EEG monitoring to detect in the sedated patient."
+  },
+  {
+    "id": 267,
+    "chapter": 18,
+    "front": "What is the difference between spinal shock and neurogenic shock?",
+    "back": "Spinal shock is a neurologic phenomenon of temporarily abolished reflexes, flaccid paralysis, and lost sensation below the lesion. Neurogenic shock is a hemodynamic, distributive form of shock from loss of sympathetic outflow."
+  },
+  {
+    "id": 268,
+    "chapter": 18,
+    "front": "What is the classic triad of neurogenic shock?",
+    "back": "Hypotension, bradycardia, and warm, dry, flushed skin from peripheral vasodilation. This is the opposite of hypovolemic shock, in which the patient is tachycardic with cool, clammy skin. It occurs with injuries above approximately T6."
+  },
+  {
+    "id": 269,
+    "chapter": 18,
+    "front": "How is symptomatic bradycardia in neurogenic shock treated, and what is the MAP target?",
+    "back": "Atropine 0.5 mg intravenous, repeatable, and transcutaneous pacing if refractory. The MAP target is elevated, commonly 85 to 90 mmHg for the first seven days to optimize spinal cord perfusion."
+  },
+  {
+    "id": 270,
+    "chapter": 18,
+    "front": "Which vasopressor is first-line for neurogenic shock and why is phenylephrine less ideal?",
+    "back": "Norepinephrine is first-line for its combined alpha and beta activity. Phenylephrine, a pure alpha agonist, can worsen the reflex bradycardia of neurogenic shock."
+  },
+  {
+    "id": 271,
+    "chapter": 18,
+    "front": "What spinal level is critical for diaphragm function?",
+    "back": "Lesions at or above C3 to C5 threaten the diaphragm, recalling the adage that C3, 4, and 5 keep the diaphragm alive. Lesions above C5 may abolish diaphragmatic function and require immediate ventilatory support."
+  },
+  {
+    "id": 272,
+    "chapter": 18,
+    "front": "What is central cord syndrome and who is typically affected?",
+    "back": "An incomplete injury common in older adults after hyperextension, producing greater weakness in the arms than the legs."
+  },
+  {
+    "id": 273,
+    "chapter": 18,
+    "front": "Describe Brown-Sequard syndrome.",
+    "back": "Cord hemisection producing ipsilateral motor loss and contralateral loss of pain and temperature sensation, because the spinothalamic tracts cross within a few segments of entering the cord."
+  },
+  {
+    "id": 274,
+    "chapter": 18,
+    "front": "What heralds the resolution of spinal shock?",
+    "back": "The return of reflexes, often beginning with the bulbocavernosus reflex. Assessment of whether an injury is truly complete is deferred until spinal shock resolves."
+  },
+  {
+    "id": 275,
+    "chapter": 18,
+    "front": "What objective measures predict respiratory failure in high spinal cord injury?",
+    "back": "Vital capacity and negative inspiratory force. A declining vital capacity predicts impending respiratory failure before oxygen saturation falls, especially as ascending cord edema progresses in the first days."
+  },
+  {
+    "id": 276,
+    "chapter": 18,
+    "front": "What is autonomic dysreflexia and in whom does it occur?",
+    "back": "A life-threatening syndrome in patients with injuries at or above T6, typically after spinal shock resolves. A noxious stimulus below the lesion triggers massive sympathetic discharge and dangerous hypertension."
+  },
+  {
+    "id": 277,
+    "chapter": 18,
+    "front": "What are the most common triggers of autonomic dysreflexia?",
+    "back": "A distended bladder (blocked or kinked catheter) is the most common, followed by fecal distension or impaction. Any noxious stimulus below the level of injury can trigger it."
+  },
+  {
+    "id": 278,
+    "chapter": 18,
+    "front": "What are the hallmark findings of autonomic dysreflexia?",
+    "back": "A pounding headache, flushing and sweating above the lesion, nasal congestion, and reflex bradycardia, with pale cool skin below the lesion and severe unchecked hypertension."
+  },
+  {
+    "id": 279,
+    "chapter": 18,
+    "front": "What is the immediate nursing response to autonomic dysreflexia?",
+    "back": "Sit the patient upright, loosen constrictive clothing, then search for and remove the trigger (check the catheter and bladder first, then assess for impaction). Treat refractory hypertension with a rapid short-acting agent such as nitroglycerin paste or nifedipine."
+  },
+  {
+    "id": 280,
+    "chapter": 18,
+    "front": "Why is logrolling performed and how many staff are traditionally used?",
+    "back": "To keep the spine in neutral alignment during movement. It is traditionally a four-person maneuver with one person dedicated to the head and calling the count."
+  },
+  {
+    "id": 281,
+    "chapter": 18,
+    "front": "What is the status of high-dose corticosteroids for acute spinal cord injury?",
+    "back": "Routine high-dose corticosteroid therapy has fallen out of favor in current guidance because the harms generally outweigh uncertain benefit; its use should be the exception."
+  },
+  {
+    "id": 282,
+    "chapter": 18,
+    "front": "What does the ASIA Impairment Scale grade, and what is sacral sparing?",
+    "back": "It grades SCI severity from A (complete) through E (normal). Sacral sparing is preserved sensation at the anal mucocutaneous junction or voluntary anal contraction, indicating an incomplete injury with a better prognosis."
+  },
+  {
+    "id": 283,
+    "chapter": 19,
+    "front": "What is the golden hour in trauma care?",
+    "back": "The concept that definitive intervention delivered soon after injury saves lives that delay forfeits, capturing the time-sensitive nature of trauma."
+  },
+  {
+    "id": 284,
+    "chapter": 19,
+    "front": "What does the XABCDE primary survey stand for?",
+    "back": "X for exsanguinating hemorrhage control, A for airway with cervical spine protection, B for breathing, C for circulation with hemorrhage control, D for disability, and E for exposure with environmental control."
+  },
+  {
+    "id": 285,
+    "chapter": 19,
+    "front": "How is exsanguinating extremity hemorrhage controlled first in trauma?",
+    "back": "Direct pressure, then a tourniquet applied proximal to the wound and tightened until bleeding stops, and hemostatic dressings for junctional sites. The tourniquet application time is documented."
+  },
+  {
+    "id": 286,
+    "chapter": 19,
+    "front": "What are the classic sites of major occult blood loss in trauma?",
+    "back": "The chest, abdomen, pelvis, retroperitoneum, and long bones, sometimes phrased as blood on the floor and four more."
+  },
+  {
+    "id": 287,
+    "chapter": 19,
+    "front": "What is the lethal triad in trauma resuscitation?",
+    "back": "Hypothermia, acidosis, and coagulopathy in a self-reinforcing cycle, sometimes expanded to a diamond by adding hypocalcemia. Breaking this cycle is the aim of damage-control resuscitation."
+  },
+  {
+    "id": 288,
+    "chapter": 19,
+    "front": "What is permissive hypotension and when is it used?",
+    "back": "Accepting a lower-than-normal blood pressure, often systolic around 80 to 90 mmHg, in the bleeding patient without brain injury, to avoid dislodging clots and diluting clotting factors."
+  },
+  {
+    "id": 289,
+    "chapter": 19,
+    "front": "What is the balanced transfusion ratio in damage-control resuscitation?",
+    "back": "Packed red cells, plasma, and platelets in a ratio approximating 1 to 1 to 1, replicating whole blood. Low-titer group O whole blood is increasingly used as first-line."
+  },
+  {
+    "id": 290,
+    "chapter": 19,
+    "front": "What is the dose and timing window for tranexamic acid in trauma?",
+    "back": "Tranexamic acid is given within three hours of injury, typically a 1 gram loading dose, and reduces mortality from bleeding."
+  },
+  {
+    "id": 291,
+    "chapter": 19,
+    "front": "Why is calcium replaced during massive transfusion?",
+    "back": "Citrated blood products bind calcium, and hypocalcemia worsens both coagulopathy and cardiac function."
+  },
+  {
+    "id": 292,
+    "chapter": 19,
+    "front": "Describe the four classes of hemorrhagic shock by volume lost.",
+    "back": "Class I is up to 15 percent with minimal signs; Class II is 15 to 30 percent with tachycardia and narrowed pulse pressure; Class III is 30 to 40 percent with hypotension and confusion, typically needing blood; Class IV is over 40 percent with profound hypotension and depressed consciousness."
+  },
+  {
+    "id": 293,
+    "chapter": 19,
+    "front": "What are the three patterns of response to initial transfusion?",
+    "back": "A rapid responder stabilizes and stays stable; a transient responder improves then deteriorates as bleeding continues (needs operative control); a nonresponder fails to improve, indicating catastrophic hemorrhage or a nonhemorrhagic cause."
+  },
+  {
+    "id": 294,
+    "chapter": 19,
+    "front": "What does the AMPLE mnemonic stand for in trauma history?",
+    "back": "Allergies, Medications, Past illnesses and pregnancy, Last meal, and Events and environment of the injury."
+  },
+  {
+    "id": 295,
+    "chapter": 19,
+    "front": "When is a urinary catheter avoided during the trauma survey?",
+    "back": "When blood is present at the urethral meatus, which suggests urethral injury. Blind catheterization could convert a partial tear into a complete disruption."
+  },
+  {
+    "id": 296,
+    "chapter": 19,
+    "front": "What is the largest-bore peripheral IV access preferred in trauma and why?",
+    "back": "Two short, large-bore catheters, ideally 14 or 16 gauge in the antecubital fossae, because resistance to flow rises with catheter length and falls steeply with diameter, permitting the highest flow rates."
+  },
+  {
+    "id": 297,
+    "chapter": 19,
+    "front": "What is a tertiary survey and why is it needed?",
+    "back": "A repeat head-to-toe examination performed within the first day once the patient is stabilized, because a meaningful fraction of injuries, particularly extremity and small fractures, are missed during the chaotic initial resuscitation."
+  },
+  {
+    "id": 298,
+    "chapter": 19,
+    "front": "What is damage-control surgery?",
+    "back": "An abbreviated initial operation to control bleeding and contamination, deferring definitive repair until the patient has been warmed and resuscitated in the ICU, mirroring the priorities of damage-control resuscitation."
+  },
+  {
+    "id": 299,
+    "chapter": 20,
+    "front": "Why does velocity dominate injury severity in kinematics?",
+    "back": "Kinetic energy equals one-half mass times velocity squared. Because velocity is squared, doubling speed roughly quadruples the energy the body must absorb."
+  },
+  {
+    "id": 300,
+    "chapter": 20,
+    "front": "What is the index of suspicion in trauma kinematics?",
+    "back": "Anticipatory thinking that uses the physics of the event to predict probable injuries before imaging, allowing trauma teams to find occult injuries before they become fatal."
+  },
+  {
+    "id": 301,
+    "chapter": 20,
+    "front": "What is the classic deceleration injury of the aorta?",
+    "back": "The relatively mobile aortic arch shears against the fixed descending aorta at the ligamentum arteriosum during rapid deceleration."
+  },
+  {
+    "id": 302,
+    "chapter": 20,
+    "front": "What does the seatbelt sign suggest?",
+    "back": "A bruise across the lower abdomen associated with hollow-organ rupture and lumbar spine Chance fractures. It warrants careful evaluation for bowel injury even when the patient initially feels well."
+  },
+  {
+    "id": 303,
+    "chapter": 20,
+    "front": "What injuries are associated with a down-and-under path in a frontal collision?",
+    "back": "The knees drive into the dashboard, transmitting force up the femur to dislocate the hip and fracture the pelvis."
+  },
+  {
+    "id": 304,
+    "chapter": 20,
+    "front": "Why are impaled objects stabilized in place rather than removed?",
+    "back": "The object may be tamponading a vessel it has lacerated; removal is performed only in a controlled surgical setting."
+  },
+  {
+    "id": 305,
+    "chapter": 20,
+    "front": "What is cavitation in gunshot wounds?",
+    "back": "High-velocity rounds create a temporary cavity, a transient outward stretching of tissue far wider than the bullet, which can injure structures the projectile never directly touched. Dense or fluid-filled organs tolerate it poorly."
+  },
+  {
+    "id": 306,
+    "chapter": 20,
+    "front": "What are the four categories of blast injury?",
+    "back": "Primary (pressure wave damaging air-filled organs: ears, lungs, bowel), secondary (flying debris causing penetrating trauma, the most common), tertiary (body hurled against objects causing blunt trauma), and quaternary (burns, inhalation, crush, and illness exacerbation)."
+  },
+  {
+    "id": 307,
+    "chapter": 20,
+    "front": "Which organs are preferentially injured by primary blast injury?",
+    "back": "Air-filled and air-fluid interface organs: the tympanic membranes (may rupture), the lungs (blast lung with hemorrhage and air embolism risk), and the bowel (may perforate)."
+  },
+  {
+    "id": 308,
+    "chapter": 20,
+    "front": "Why must positive-pressure ventilation be delivered cautiously in blast lung?",
+    "back": "Because of the risk of air embolism. Blast lung may not be apparent immediately and can progress over hours, so respiratory status is monitored continuously."
+  },
+  {
+    "id": 309,
+    "chapter": 20,
+    "front": "What is the danger of crush injury release (reperfusion)?",
+    "back": "Reperfusion releases potassium, myoglobin, and acid into the circulation, threatening hyperkalemic cardiac arrest and acute kidney injury from rhabdomyolysis."
+  },
+  {
+    "id": 310,
+    "chapter": 20,
+    "front": "What height of fall is considered significant in an adult?",
+    "back": "A fall from greater than three times the patient's height, or roughly 15 to 20 feet."
+  },
+  {
+    "id": 311,
+    "chapter": 20,
+    "front": "What injury pattern follows a feet-first fall?",
+    "back": "Force transmits up the axial skeleton, producing calcaneal fractures, lower-extremity fractures, pelvic injury, and lumbar spine compression fractures (the lover's leap or Don Juan pattern)."
+  },
+  {
+    "id": 312,
+    "chapter": 20,
+    "front": "How do high-velocity rounds compare with low-velocity penetrating injuries?",
+    "back": "High-velocity rounds (rifles, military weapons) carry vastly greater kinetic energy and produce extensive cavitation, fragmentation, and secondary missiles, so the same location carries a far graver prognosis than a knife wound."
+  },
+  {
+    "id": 313,
+    "chapter": 20,
+    "front": "Why can children sustain severe internal injury without external signs or rib fractures?",
+    "back": "Their relatively large heads, pliable skeletons, and proportionally larger abdomens distribute force differently, often producing significant internal injury without the rib fractures that would accompany the same force in an adult."
+  },
+  {
+    "id": 314,
+    "chapter": 21,
+    "front": "What is a tension pneumothorax and how is it diagnosed?",
+    "back": "Air enters the pleural space through a one-way valve, collapsing the lung, shifting the mediastinum, and obstructing venous return. It is a clinical diagnosis and treatment must never wait for a chest radiograph."
+  },
+  {
+    "id": 315,
+    "chapter": 21,
+    "front": "What are the classic findings of tension pneumothorax?",
+    "back": "Severe respiratory distress, absent or diminished breath sounds on the affected side, hyperresonance to percussion, hypotension, tachycardia, and distended neck veins. Tracheal deviation away from the affected side is a late, unreliable sign."
+  },
+  {
+    "id": 316,
+    "chapter": 21,
+    "front": "Where is needle decompression performed for tension pneumothorax?",
+    "back": "The fifth intercostal space at the anterior axillary line, or the second intercostal space at the midclavicular line, with a large-bore catheter typically 8 centimeters long. It must always be followed by tube thoracostomy."
+  },
+  {
+    "id": 317,
+    "chapter": 21,
+    "front": "What does tidaling in a chest tube water seal chamber indicate?",
+    "back": "The rise and fall of fluid with respiration confirms the tube is patent and communicates with the pleural space. Its absence may mean the lung has re-expanded or the tube is kinked or clotted."
+  },
+  {
+    "id": 318,
+    "chapter": 21,
+    "front": "What does continuous bubbling in the chest tube water seal chamber indicate?",
+    "back": "An air leak, which the nurse localizes by tracing the system. A new leak suggests a leak in the lung or a loose connection."
+  },
+  {
+    "id": 319,
+    "chapter": 21,
+    "front": "How is a massive hemothorax defined?",
+    "back": "An initial chest tube output of 1,500 milliliters or more, or ongoing output of 200 milliliters per hour for two to four hours. These thresholds signal the need for operative thoracotomy."
+  },
+  {
+    "id": 320,
+    "chapter": 21,
+    "front": "How does percussion distinguish hemothorax from pneumothorax?",
+    "back": "Hemothorax is dull to percussion over the affected side, whereas pneumothorax is hyperresonant."
+  },
+  {
+    "id": 321,
+    "chapter": 21,
+    "front": "What is a flail chest and what drives the respiratory failure?",
+    "back": "Three or more adjacent ribs fractured in two or more places creating a free-floating segment that moves paradoxically. The underlying pulmonary contusion, which evolves over 24 to 48 hours, is usually the true driver of respiratory failure."
+  },
+  {
+    "id": 322,
+    "chapter": 21,
+    "front": "Why is pain control central in flail chest management?",
+    "back": "Splinting from pain reduces tidal volume and secretion clearance, leading to atelectasis and pneumonia. Multimodal analgesia including epidural analgesia and regional nerve blocks improves outcomes."
+  },
+  {
+    "id": 323,
+    "chapter": 21,
+    "front": "How is an open pneumothorax (sucking chest wound) initially managed?",
+    "back": "A three-sided occlusive dressing or vented chest seal that allows air to escape on expiration while preventing entry on inspiration, avoiding conversion to a tension pneumothorax. A definitive chest tube is placed at a separate site."
+  },
+  {
+    "id": 324,
+    "chapter": 21,
+    "front": "What is the most common clinically significant manifestation of blunt cardiac injury?",
+    "back": "Dysrhythmia. A 12-lead ECG and telemetry are obtained; a normal ECG and normal troponin effectively exclude clinically important injury. Patients are monitored for 24 to 48 hours."
+  },
+  {
+    "id": 325,
+    "chapter": 21,
+    "front": "What is Beck's triad of cardiac tamponade?",
+    "back": "Muffled heart sounds, distended neck veins, and hypotension. As little as 100 to 150 milliliters can produce profound shock because the pericardium is acutely non-compliant."
+  },
+  {
+    "id": 326,
+    "chapter": 21,
+    "front": "How do tension pneumothorax and cardiac tamponade differ on examination?",
+    "back": "Both cause hypotension and distended neck veins, but breath sounds are normal and symmetric in tamponade and absent on one side in tension pneumothorax. The bedside FAST exam settles the question quickly."
+  },
+  {
+    "id": 327,
+    "chapter": 21,
+    "front": "Where does traumatic aortic injury most commonly occur?",
+    "back": "At the aortic isthmus just distal to the left subclavian artery, from rapid deceleration shearing at a point of fixation. Survivors typically have a contained injury held by the adventitia."
+  },
+  {
+    "id": 328,
+    "chapter": 21,
+    "front": "What is anti-impulse therapy for traumatic aortic injury?",
+    "back": "Reducing the force of each cardiac contraction to lower shear stress, targeting systolic pressure near 100 to 120 mmHg and heart rate below 80. Esmolol is titrated first, then a vasodilator like nicardipine; beta-blockade precedes vasodilation to prevent reflex tachycardia."
+  },
+  {
+    "id": 329,
+    "chapter": 22,
+    "front": "Which solid organs are most commonly injured in blunt abdominal trauma?",
+    "back": "The spleen (most frequently injured) and the liver (second most common and a major source of life-threatening hemorrhage)."
+  },
+  {
+    "id": 330,
+    "chapter": 22,
+    "front": "What is Kehr's sign?",
+    "back": "Referred pain to the left shoulder caused by diaphragmatic irritation from blood, associated with splenic injury."
+  },
+  {
+    "id": 331,
+    "chapter": 22,
+    "front": "What does nonoperative management of splenic injury require from nursing?",
+    "back": "Intensive surveillance of serial vital signs, abdominal examinations, and hemoglobin trends, with bed rest and activity restrictions, because a spleen that seemed stable can rupture suddenly days later."
+  },
+  {
+    "id": 332,
+    "chapter": 22,
+    "front": "What vaccinations and risk follow splenectomy?",
+    "back": "Vaccination against pneumococcus, meningococcus, and Haemophilus influenzae, because of lifelong risk of overwhelming post-splenectomy infection. The patient is taught to seek care urgently for any fever and carry documentation of asplenic status."
+  },
+  {
+    "id": 333,
+    "chapter": 22,
+    "front": "Why is the FAST exam limited in abdominal trauma?",
+    "back": "It detects free fluid but cannot reliably identify the specific organ injured, the source of bleeding, or hollow viscus and retroperitoneal injury. A negative FAST does not exclude significant injury."
+  },
+  {
+    "id": 334,
+    "chapter": 22,
+    "front": "What is the cardinal sign of renal injury and its limitation?",
+    "back": "Hematuria, although the degree does not reliably predict severity, and major vascular pedicle injuries can present without it."
+  },
+  {
+    "id": 335,
+    "chapter": 22,
+    "front": "When is blind urinary catheterization contraindicated, and why?",
+    "back": "When urethral injury is suspected (blood at the meatus, inability to void, high-riding prostate, perineal or scrotal bruising), because blind catheterization can convert a partial tear into a complete disruption. Retrograde urethrography is performed first."
+  },
+  {
+    "id": 336,
+    "chapter": 22,
+    "front": "Why are pelvic fractures so dangerous?",
+    "back": "Disruption of the rigid pelvic ring tears the rich venous plexus and arterial branches, creating a space that can hold a fatal volume of blood. They are a leading cause of preventable hemorrhagic death."
+  },
+  {
+    "id": 337,
+    "chapter": 22,
+    "front": "Where is a pelvic binder centered and what is a common error?",
+    "back": "Over the greater trochanters, not the iliac crests, to compress the ring and tamponade venous bleeding. Placing it too high over the iliac crests fails to close the ring and may worsen certain fracture patterns."
+  },
+  {
+    "id": 338,
+    "chapter": 22,
+    "front": "How often is the pelvis palpated for stability and why?",
+    "back": "Only once, gently, because repeated rocking can dislodge clot and worsen bleeding."
+  },
+  {
+    "id": 339,
+    "chapter": 22,
+    "front": "What is damage-control surgery in abdominal trauma?",
+    "back": "A staged strategy: the first operation controls hemorrhage and contamination quickly, packs the abdomen, and leaves it temporarily open. The patient is resuscitated in the ICU before returning for definitive surgery 24 to 48 hours later."
+  },
+  {
+    "id": 340,
+    "chapter": 22,
+    "front": "How is abdominal compartment syndrome defined and measured?",
+    "back": "Sustained intra-abdominal pressure above 20 mmHg with new organ dysfunction. It is measured through the bladder using the urinary catheter, with the patient supine at end-expiration and the transducer zeroed at the iliac crest in the midaxillary line."
+  },
+  {
+    "id": 341,
+    "chapter": 22,
+    "front": "What triad of findings suggests abdominal compartment syndrome?",
+    "back": "Oliguria from compressed renal perfusion, difficulty ventilating with rising peak airway pressures from the splinted diaphragm, and hypotension from reduced venous return."
+  },
+  {
+    "id": 342,
+    "chapter": 22,
+    "front": "How are bladder injuries classified and managed?",
+    "back": "Extraperitoneal rupture is often managed with catheter drainage alone, while intraperitoneal rupture, in which urine spills into the abdomen, requires surgical repair. Bladder injury is strongly associated with pelvic fractures."
+  },
+  {
+    "id": 343,
+    "chapter": 22,
+    "front": "What signs warn of evolving peritonitis from hollow viscus injury?",
+    "back": "Increasing pain, distension, rigidity, fever, and a rising white blood cell count over hours to days. The mesentery can be torn in deceleration even when the bowel wall appears intact, causing delayed ischemia."
+  },
+  {
+    "id": 344,
+    "chapter": 23,
+    "front": "What must be documented before and after any manipulation or splinting of an extremity?",
+    "back": "Neurovascular status: distal pulses, capillary refill, skin color and temperature, sensation, and motor function, compared to the uninjured limb. A deteriorating examination is often the first clue to a developing complication."
+  },
+  {
+    "id": 345,
+    "chapter": 23,
+    "front": "How is exsanguinating extremity hemorrhage controlled?",
+    "back": "Direct pressure first, then a tourniquet applied proximal to the injury and tightened until bleeding stops and the distal pulse is eliminated. The application time is recorded; hemostatic gauze packs junctional zones."
+  },
+  {
+    "id": 346,
+    "chapter": 23,
+    "front": "Why should a properly indicated tourniquet not be loosened for pain?",
+    "back": "It stays in place until the patient reaches a setting where the bleeding source can be managed. Prolonged tourniquet release can flood the circulation with potassium, lactate, and ischemic byproducts, so monitoring must be in place before release."
+  },
+  {
+    "id": 347,
+    "chapter": 23,
+    "front": "How much blood can a femoral shaft fracture sequester?",
+    "back": "More than one liter into the thigh, and bilateral femur fractures contribute meaningfully to hemorrhagic shock. A traction splint reduces blood loss and pain."
+  },
+  {
+    "id": 348,
+    "chapter": 23,
+    "front": "When are traction splints contraindicated?",
+    "back": "When there is an associated pelvic fracture or knee injury."
+  },
+  {
+    "id": 349,
+    "chapter": 23,
+    "front": "What is fat embolism syndrome and its classic triad?",
+    "back": "A complication of long bone fractures presenting 24 to 72 hours after injury with hypoxemia, neurologic changes, and a petechial rash. The nurse monitors oxygenation and mental status in femoral and pelvic fracture patients."
+  },
+  {
+    "id": 350,
+    "chapter": 23,
+    "front": "How quickly should antibiotics be given for an open fracture and which agent?",
+    "back": "As early as possible, ideally within one hour of injury, because timely administration is one of the strongest predictors of preventing infection. A first-generation cephalosporin such as cefazolin is standard for lower-grade injuries."
+  },
+  {
+    "id": 351,
+    "chapter": 23,
+    "front": "What is the earliest and most reliable sign of acute compartment syndrome?",
+    "back": "Pain out of proportion to the injury, worsened by passive stretch of the muscles in the compartment. Pulselessness and paralysis are late and ominous signs indicating tissue damage has already occurred."
+  },
+  {
+    "id": 352,
+    "chapter": 23,
+    "front": "What are the six Ps of compartment syndrome?",
+    "back": "Pain, paresthesia, pallor, paralysis, pulselessness, and poikilothermia."
+  },
+  {
+    "id": 353,
+    "chapter": 23,
+    "front": "What is the definitive treatment of acute compartment syndrome?",
+    "back": "Emergent fasciotomy, a surgical release of the fascia to relieve pressure and restore perfusion. Time is muscle: irreversible damage begins within a few hours of sustained ischemia."
+  },
+  {
+    "id": 354,
+    "chapter": 23,
+    "front": "How should a limb at risk for compartment syndrome be positioned?",
+    "back": "Elevated only to the level of the heart, not above, because excessive elevation reduces arterial inflow and can worsen ischemia. Constricting casts or dressings are loosened or bivalved at the first concern."
+  },
+  {
+    "id": 355,
+    "chapter": 23,
+    "front": "What is crush syndrome?",
+    "back": "A life-threatening combination of hyperkalemia, metabolic acidosis, and acute kidney injury when crushed muscle is reperfused, releasing myoglobin, potassium, and phosphate from rhabdomyolysis."
+  },
+  {
+    "id": 356,
+    "chapter": 23,
+    "front": "What is the single most effective intervention for crush injury and the urine output target?",
+    "back": "Early and generous intravenous fluid resuscitation, ideally begun before extrication, to restore perfusion and flush myoglobin. A brisk urine output around 200 to 300 milliliters per hour is targeted in the adult."
+  },
+  {
+    "id": 357,
+    "chapter": 23,
+    "front": "How is hyperkalemia from crush injury managed?",
+    "back": "Continuous cardiac monitoring for peaked T waves and widening QRS, calcium to stabilize the myocardium, insulin and glucose to shift potassium intracellularly, and dialysis for refractory cases."
+  },
+  {
+    "id": 358,
+    "chapter": 23,
+    "front": "How is an amputated part preserved for replantation?",
+    "back": "Gently cleansed of gross debris, wrapped in saline-moistened sterile gauze, sealed in a plastic bag, and placed in a container of ice water. It must never be placed directly on ice, which freezes and destroys the tissue."
+  },
+  {
+    "id": 359,
+    "chapter": 23,
+    "front": "What are the hard signs of extremity vascular injury?",
+    "back": "Pulsatile bleeding, an expanding hematoma, an absent distal pulse, and a palpable thrill or audible bruit. Hard signs mandate urgent surgical exploration; restoration of flow within a few hours offers the best chance of limb salvage."
+  },
+  {
+    "id": 360,
+    "chapter": 24,
+    "front": "What is the first priority in maxillofacial trauma?",
+    "back": "Airway protection. Blood, broken teeth, swelling, and disrupted anatomy can obstruct the airway rapidly, so suction is kept ready, difficult intubation is anticipated, and a surgical airway may be needed."
+  },
+  {
+    "id": 361,
+    "chapter": 24,
+    "front": "Why is blind nasal tube passage avoided in suspected basilar skull fracture?",
+    "back": "Because the tube can be misdirected intracranially through the fracture. This applies to nasogastric and nasotracheal tubes."
+  },
+  {
+    "id": 362,
+    "chapter": 24,
+    "front": "Describe the Le Fort classification of midface fractures.",
+    "back": "Le Fort I separates the maxilla horizontally, Le Fort II creates a pyramidal fracture involving the nasal bridge, and Le Fort III produces complete craniofacial separation. Higher grades carry greater risk of skull base injury, CSF leak, and airway compromise."
+  },
+  {
+    "id": 363,
+    "chapter": 24,
+    "front": "Why must a nasal septal hematoma be recognized and drained?",
+    "back": "If not drained, it can destroy the cartilage and cause a saddle nose deformity or abscess. The nasal bone is the most commonly fractured facial bone."
+  },
+  {
+    "id": 364,
+    "chapter": 24,
+    "front": "What is an orbital floor (blowout) fracture and its findings?",
+    "back": "A fracture that can trap inferior eye structures, producing double vision on upward gaze and cheek numbness from infraorbital nerve injury. Entrapment with pain, nausea, and bradycardia (oculocardiac reflex) requires surgical release."
+  },
+  {
+    "id": 365,
+    "chapter": 24,
+    "front": "How does the nurse handle clear fluid draining from the nose or ear after facial trauma?",
+    "back": "It may represent CSF leak; note a target or halo sign on gauze and avoid packing the nose or ear, which risks ascending infection."
+  },
+  {
+    "id": 366,
+    "chapter": 24,
+    "front": "What is kept at the bedside for a patient with jaws wired shut, and why?",
+    "back": "Wire cutters, to release the fixation if vomiting or airway compromise occurs."
+  },
+  {
+    "id": 367,
+    "chapter": 24,
+    "front": "What is the single most important measure of eye function in ocular trauma?",
+    "back": "Visual acuity, assessed and documented for each eye separately as a baseline against which deterioration is measured, even if only as the ability to count fingers or perceive light."
+  },
+  {
+    "id": 368,
+    "chapter": 24,
+    "front": "What are the signs of an open globe injury?",
+    "back": "A teardrop-shaped or peaked pupil pointing toward the rupture, extrusion of dark uveal tissue, a shallow anterior chamber, iris prolapse, a subconjunctival hemorrhage wrapping around the cornea, and severe vision loss."
+  },
+  {
+    "id": 369,
+    "chapter": 24,
+    "front": "How is a suspected open globe protected?",
+    "back": "With a rigid eye shield (not a pad) that touches only the bony rim, never applying pressure and never removing an impaled object, because pressure can express the intraocular contents. Pain and nausea are controlled to prevent Valsalva."
+  },
+  {
+    "id": 370,
+    "chapter": 24,
+    "front": "Why are alkali eye burns more devastating than acid burns?",
+    "back": "Alkali penetrates tissue rapidly and continues to damage deeper structures, whereas acids coagulate surface proteins and create a barrier that limits penetration."
+  },
+  {
+    "id": 371,
+    "chapter": 24,
+    "front": "What is the first intervention for a chemical eye injury?",
+    "back": "Immediate copious irrigation with sterile saline or balanced solution, started before checking acuity or waiting for an ophthalmologist, continued until the ocular surface pH normalizes to a neutral range."
+  },
+  {
+    "id": 372,
+    "chapter": 24,
+    "front": "What is retrobulbar hemorrhage and how is it relieved?",
+    "back": "A collection of blood behind the globe producing an orbital compartment syndrome with proptosis, pain, decreased vision, and a firm globe. It may require emergent lateral canthotomy within an hour or two to relieve pressure and save sight."
+  },
+  {
+    "id": 373,
+    "chapter": 24,
+    "front": "How is a hyphema managed?",
+    "back": "Head elevation to 30 to 45 degrees, an eye shield, and activity limitation to reduce rebleeding risk, which often occurs a few days later and can be worse than the initial bleed. Intraocular pressure is monitored."
+  },
+  {
+    "id": 374,
+    "chapter": 24,
+    "front": "What signs of inhalation injury accompany facial burns?",
+    "back": "Singed nasal hairs and eyebrows, soot around the nose and mouth, carbonaceous sputum, hoarseness, a brassy cough, and stridor. The threshold for early intubation is low because swelling worsens over hours."
+  },
+  {
+    "id": 375,
+    "chapter": 24,
+    "front": "Why does standard pulse oximetry miss carbon monoxide poisoning?",
+    "back": "It cannot distinguish carboxyhemoglobin from oxyhemoglobin. Co-oximetry is needed, and treatment is high-flow 100 percent oxygen."
+  },
+  {
+    "id": 376,
+    "chapter": 25,
+    "front": "What are the three zones of burn injury?",
+    "back": "The central zone of coagulation (irreversibly destroyed), the surrounding zone of stasis (injured but salvageable, protected by good resuscitation), and the outer zone of hyperemia (inflamed but viable, usually recovers)."
+  },
+  {
+    "id": 377,
+    "chapter": 25,
+    "front": "Which burns count toward % TBSA for fluid resuscitation?",
+    "back": "Only partial-thickness and full-thickness burns. Superficial (first-degree) burns are excluded; including them inflates the calculated fluid requirement and contributes to fluid creep."
+  },
+  {
+    "id": 378,
+    "chapter": 25,
+    "front": "How does the Rule of Nines divide the adult body?",
+    "back": "Head and neck 9 percent, each arm 9 percent, anterior trunk 18 percent, posterior trunk 18 percent, each leg 18 percent, and perineum 1 percent. The patient's palm including fingers approximates 1 percent for scattered burns."
+  },
+  {
+    "id": 379,
+    "chapter": 25,
+    "front": "State the Parkland formula and its timing.",
+    "back": "4 mL of lactated Ringer's per kilogram per % TBSA over the first 24 hours, with half given in the first 8 hours calculated from the time of injury (not arrival) and the remaining half over the next 16 hours."
+  },
+  {
+    "id": 380,
+    "chapter": 25,
+    "front": "What is the modified Brooke formula and why is it used?",
+    "back": "2 mL/kg/% TBSA, reflecting a shift toward more restrictive resuscitation to avoid fluid creep, which is linked to compartment syndromes, pulmonary edema, and deepening of partial-thickness wounds."
+  },
+  {
+    "id": 381,
+    "chapter": 25,
+    "front": "What is the urine output target during burn resuscitation?",
+    "back": "0.5 mL/kg/hr in adults (roughly 30 to 50 mL/hr), and 1 mL/kg/hr in children under 30 kg. The infusion is titrated hourly to this endpoint, not run blindly to a calculated number."
+  },
+  {
+    "id": 382,
+    "chapter": 25,
+    "front": "Why is the urine output target raised in electrical or crush burns?",
+    "back": "Deep muscle destruction releases myoglobin (tea-colored urine), threatening pigment-induced kidney injury. The target is raised to 1 to 1.5 mL/kg/hr to flush the pigment, and sodium bicarbonate may alkalinize the urine."
+  },
+  {
+    "id": 383,
+    "chapter": 25,
+    "front": "Why is lactated Ringer's preferred over normal saline in burn resuscitation?",
+    "back": "Because large-volume normal saline produces hyperchloremic metabolic acidosis."
+  },
+  {
+    "id": 384,
+    "chapter": 25,
+    "front": "How does carbon monoxide affect oxygen delivery and how is it treated?",
+    "back": "It binds hemoglobin with about 200 times the affinity of oxygen, producing functional anemia despite normal arterial oxygen tension. Treatment is high-flow 100 percent oxygen, which shortens its half-life from hours to under an hour; hyperbaric oxygen is considered for severe cases."
+  },
+  {
+    "id": 385,
+    "chapter": 25,
+    "front": "What is the antidote for cyanide poisoning in a fire victim and its clue?",
+    "back": "Hydroxocobalamin, typically 5 g intravenously, which turns urine and skin red. Suspect cyanide with persistent lactic acidosis and altered mentation despite adequate oxygenation."
+  },
+  {
+    "id": 386,
+    "chapter": 25,
+    "front": "What is the definitive treatment of a circumferential full-thickness burn compromising perfusion?",
+    "back": "Escharotomy, a surgical incision through the eschar to release pressure. The nurse monitors for increasing pain, pallor, paresthesia, coolness, and diminishing distal pulse, guided by serial neurovascular checks."
+  },
+  {
+    "id": 387,
+    "chapter": 25,
+    "front": "Why is the burn patient hypermetabolic and what nutrition is needed?",
+    "back": "After resuscitation, energy expenditure, catabolism, and muscle wasting soar for months. Early high-protein enteral nutrition, ideally within the first day, preserves gut integrity and supports wound healing."
+  },
+  {
+    "id": 388,
+    "chapter": 25,
+    "front": "Compare silver sulfadiazine and mafenide acetate as burn topical agents.",
+    "back": "Silver sulfadiazine does not penetrate eschar well and can cause transient leukopenia. Mafenide acetate penetrates eschar (useful on cartilage-bearing areas like the ear) but is painful and inhibits carbonic anhydrase, causing metabolic acidosis."
+  },
+  {
+    "id": 389,
+    "chapter": 25,
+    "front": "Why are prophylactic systemic antibiotics avoided in burns?",
+    "back": "They breed resistant organisms; antibiotics are reserved for documented infection. Loss of the skin barrier makes infection the leading late cause of death, so the nurse watches for subtle signs of burn wound sepsis."
+  },
+  {
+    "id": 390,
+    "chapter": 25,
+    "front": "List several American Burn Association burn center referral criteria.",
+    "back": "Partial-thickness burns greater than 10 percent TBSA, any full-thickness burn, burns of the face, hands, feet, genitalia, perineum, or major joints, electrical or chemical burns, inhalation injury, burns with complicating disorders or concomitant trauma, and children in hospitals lacking pediatric expertise."
+  },
+  {
+    "id": 391,
+    "chapter": 26,
+    "front": "How is hypothermia graded by core temperature?",
+    "back": "Mild is 32 to 35 degrees Celsius, moderate is 28 to 32, and severe is below 28. Core temperature is measured with a low-reading esophageal or bladder probe."
+  },
+  {
+    "id": 392,
+    "chapter": 26,
+    "front": "What ECG finding is characteristic of hypothermia?",
+    "back": "The Osborn (J) wave, a positive deflection at the junction of the QRS complex and ST segment, which becomes more prominent as temperature falls."
+  },
+  {
+    "id": 393,
+    "chapter": 26,
+    "front": "Why is the severely hypothermic patient handled gently?",
+    "back": "The hypothermic myocardium is extremely irritable; rough handling or aggressive procedures can precipitate ventricular fibrillation. Physiologic bradycardia in severe hypothermia is not paced."
+  },
+  {
+    "id": 394,
+    "chapter": 26,
+    "front": "What is the principle 'not dead until warm and dead'?",
+    "back": "Resuscitation continues until core temperature reaches at least 32 to 35 degrees, because the cold brain may tolerate prolonged arrest with full neurologic recovery."
+  },
+  {
+    "id": 395,
+    "chapter": 26,
+    "front": "What are afterdrop and rewarming shock?",
+    "back": "Afterdrop is a paradoxical fall in core temperature as cold peripheral blood returns to the center during rewarming. Rewarming shock is hypotension from peripheral vasodilation during warming."
+  },
+  {
+    "id": 396,
+    "chapter": 26,
+    "front": "How is heat stroke defined and why are antipyretics useless?",
+    "back": "A core temperature above 40 degrees with central nervous system dysfunction. Antipyretics are useless because heat stroke is a failure of thermoregulation, not a regulated set-point change like fever."
+  },
+  {
+    "id": 397,
+    "chapter": 26,
+    "front": "What are the most effective cooling methods for heat stroke and the target?",
+    "back": "Evaporative cooling (misting with tepid water while fans blow) and ice-water immersion, cooling to roughly 38 to 39 degrees then stopping to avoid overshoot. Shivering is suppressed with benzodiazepines."
+  },
+  {
+    "id": 398,
+    "chapter": 26,
+    "front": "What is the antidote for malignant hyperthermia and its earliest sign?",
+    "back": "Dantrolene, given as an initial 2.5 mg/kg intravenous bolus and repeated until the crisis breaks. A sharply rising end-tidal carbon dioxide is often the earliest sign; it is triggered by volatile anesthetics and succinylcholine."
+  },
+  {
+    "id": 399,
+    "chapter": 26,
+    "front": "How is serotonin syndrome distinguished from neuroleptic malignant syndrome?",
+    "back": "Serotonin syndrome develops over hours from serotonergic drugs with neuromuscular hyperactivity, clonus, and hyperreflexia greater in the lower limbs. NMS develops over days from dopamine blockers with lead-pipe rigidity."
+  },
+  {
+    "id": 400,
+    "chapter": 26,
+    "front": "What is the central problem in drowning and why is ABC reordered?",
+    "back": "Hypoxemia from surfactant washout, alveolar collapse, and aspiration. The sequence is reordered to airway and breathing first because the arrest is caused by hypoxia, making rescue breaths the highest priority."
+  },
+  {
+    "id": 401,
+    "chapter": 26,
+    "front": "What delayed complication is anticipated after drowning?",
+    "back": "Acute respiratory distress syndrome, which may develop hours after the event, so even an apparently recovered patient is observed for delayed deterioration."
+  },
+  {
+    "id": 402,
+    "chapter": 26,
+    "front": "How is pit viper snakebite managed and what measures are harmful?",
+    "back": "Mark the leading edge of swelling with the time, immobilize the limb at heart level, and give Crotalidae polyvalent immune Fab antivenom dosed by severity. Tourniquets, incision, suction, and ice are harmful and avoided."
+  },
+  {
+    "id": 403,
+    "chapter": 26,
+    "front": "Describe the anticholinergic toxidrome.",
+    "back": "Hot, dry, flushed skin, dilated pupils, urinary retention, delirium, and tachycardia: red as a beet, dry as a bone, blind as a bat, mad as a hatter."
+  },
+  {
+    "id": 404,
+    "chapter": 26,
+    "front": "Describe the cholinergic toxidrome and its cause.",
+    "back": "Seen with organophosphates, the SLUDGE picture of salivation, lacrimation, urination, defecation, gastrointestinal distress, and emesis, plus bronchorrhea and bradycardia."
+  },
+  {
+    "id": 405,
+    "chapter": 26,
+    "front": "What is the opioid toxidrome and its antidote dosing?",
+    "back": "The triad of respiratory depression, pinpoint pupils, and coma. Naloxone is started at 0.04 to 0.4 mg and titrated upward; re-dosing or an infusion may be needed because naloxone is shorter-acting than many opioids."
+  },
+  {
+    "id": 406,
+    "chapter": 26,
+    "front": "When is activated charcoal used and when is it withheld?",
+    "back": "It adsorbs many toxins if given within about one hour of ingestion, but is withheld when the airway is unprotected or the agent is poorly bound (alcohols, metals, hydrocarbons), because aspiration causes severe pneumonitis."
+  },
+  {
+    "id": 407,
+    "chapter": 27,
+    "front": "What is the current definition of sepsis?",
+    "back": "Life-threatening organ dysfunction caused by a dysregulated host response to infection. The diagnosis now turns on evidence the infection is harming organs, not just on SIRS vital-sign criteria."
+  },
+  {
+    "id": 408,
+    "chapter": 27,
+    "front": "How is septic shock clinically identified?",
+    "back": "Persisting hypotension requiring vasopressors to maintain a MAP of 65 mmHg or greater, together with a serum lactate above 2 mmol/L despite adequate fluid resuscitation."
+  },
+  {
+    "id": 409,
+    "chapter": 27,
+    "front": "What does the quick SOFA (qSOFA) screen include?",
+    "back": "Any two of altered mentation, a respiratory rate of 22 or greater, and a systolic blood pressure of 100 mmHg or less."
+  },
+  {
+    "id": 410,
+    "chapter": 27,
+    "front": "Why is septic shock called distributive?",
+    "back": "Widespread vasodilation and capillary leak drop systemic vascular resistance, so the patient may have warm extremities, a bounding pulse, and a wide pulse pressure, with high cardiac output but impaired tissue oxygen extraction, producing elevated lactate despite normal pressure."
+  },
+  {
+    "id": 411,
+    "chapter": 27,
+    "front": "List the five components of the Surviving Sepsis hour-1 bundle.",
+    "back": "Measure lactate (remeasure if above 2 mmol/L), obtain blood cultures before antibiotics, administer broad-spectrum antibiotics, begin rapid 30 mL/kg crystalloid for hypotension or lactate of 4 or greater, and apply vasopressors for persistent hypotension to maintain MAP at least 65 mmHg."
+  },
+  {
+    "id": 412,
+    "chapter": 27,
+    "front": "Why must blood cultures be drawn before antibiotics, but not delay them?",
+    "back": "So the source can later be identified and therapy de-escalated, but antibiotics must not wait for a difficult blood draw in a profoundly unstable patient because each hour of delay in septic shock measurably increases mortality."
+  },
+  {
+    "id": 413,
+    "chapter": 27,
+    "front": "What is the first-line vasopressor in septic shock and its target?",
+    "back": "Norepinephrine, titrated to maintain a MAP of 65 mmHg. It acts predominantly on alpha-adrenergic receptors to restore vascular tone with modest cardiac stimulation."
+  },
+  {
+    "id": 414,
+    "chapter": 27,
+    "front": "How is vasopressin used in septic shock?",
+    "back": "Added as a second agent at a fixed low dose of 0.03 units/min to raise pressure through a non-catecholamine pathway and spare norepinephrine. It is not titrated, and abruptly stopping it can precipitate hypotension."
+  },
+  {
+    "id": 415,
+    "chapter": 27,
+    "front": "What is the passive leg raise and why is it useful?",
+    "back": "Raising the legs while lowering the torso transiently shifts venous blood centrally; if cardiac output or pulse pressure rises, the patient is fluid-responsive. Its advantage is reversibility, testing responsiveness without committing the patient to volume."
+  },
+  {
+    "id": 416,
+    "chapter": 27,
+    "front": "What adjunctive steroid is used for refractory septic shock?",
+    "back": "Low-dose hydrocortisone, typically 200 mg per day, to support vascular tone when shock is refractory to fluids and vasopressors. Glucose is kept below 180 mg/dL."
+  },
+  {
+    "id": 417,
+    "chapter": 27,
+    "front": "What is source control and why is it essential?",
+    "back": "Physically removing or draining the focus of infection (draining an abscess, removing infected hardware, debriding necrotic tissue, relieving an obstructed infected tract), ideally within the first several hours. A patient who fails to improve on correct antibiotics often has an undrained source."
+  },
+  {
+    "id": 418,
+    "chapter": 27,
+    "front": "What is multiple organ dysfunction syndrome (MODS)?",
+    "back": "Progressive failure of organs in sequence, the final common pathway of severe sepsis and the leading cause of death in critical care. The lungs often fail first with ARDS, followed by kidneys, cardiovascular system, liver, and hematologic system with DIC."
+  },
+  {
+    "id": 419,
+    "chapter": 27,
+    "front": "What hematologic complication develops in MODS?",
+    "back": "Disseminated intravascular coagulation, in which simultaneous clotting and bleeding consume platelets and fibrinogen, prolong coagulation times, and raise D-dimer."
+  },
+  {
+    "id": 420,
+    "chapter": 27,
+    "front": "Name key elements of the central line bundle to prevent CLABSI.",
+    "back": "Maximal sterile barriers at insertion, chlorhexidine skin antisepsis, subclavian site preference over femoral when appropriate, daily review of line necessity, scrubbing the hub before access, sterile dressing maintenance, and prompt removal of unnecessary lines."
+  },
+  {
+    "id": 421,
+    "chapter": 27,
+    "front": "What measures reduce ventilator-associated pneumonia?",
+    "back": "Elevating the head of the bed to 30 to 45 degrees, daily sedation interruption and spontaneous breathing trials, oral care with chlorhexidine, subglottic suctioning where available, and stress ulcer and VTE prophylaxis."
+  },
+  {
+    "id": 422,
+    "chapter": 27,
+    "front": "What is the single most effective measure against transmission of infection?",
+    "back": "Hand hygiene."
+  },
+  {
+    "id": 423,
+    "chapter": 28,
+    "front": "How do the KDIGO criteria define acute kidney injury?",
+    "back": "A rise in creatinine of 0.3 mg/dL or more within 48 hours, a rise to 1.5 times baseline within 7 days, or a urine output below 0.5 mL/kg/hr for 6 hours."
+  },
+  {
+    "id": 424,
+    "chapter": 28,
+    "front": "What characterizes KDIGO Stage 3 AKI?",
+    "back": "A creatinine rise to 3 times baseline, a creatinine of 4 mg/dL or higher, the initiation of renal replacement therapy, or anuria for 12 hours."
+  },
+  {
+    "id": 425,
+    "chapter": 28,
+    "front": "Distinguish prerenal, intrinsic, and postrenal AKI.",
+    "back": "Prerenal results from reduced perfusion with concentrated low-sodium urine. Intrinsic involves kidney damage, most commonly acute tubular necrosis with high urine sodium. Postrenal is obstruction below the kidneys, often the most reversible cause."
+  },
+  {
+    "id": 426,
+    "chapter": 28,
+    "front": "How does fractional excretion of sodium help classify AKI?",
+    "back": "It is under 1 percent in prerenal states where the kidney conserves sodium, and above 2 percent in acute tubular necrosis where the damaged tubule wastes sodium, though it is confounded by diuretics."
+  },
+  {
+    "id": 427,
+    "chapter": 28,
+    "front": "Name common nephrotoxins the nurse helps minimize.",
+    "back": "Aminoglycoside antibiotics, vancomycin, iodinated contrast, certain chemotherapeutic agents, and nonsteroidal anti-inflammatory drugs."
+  },
+  {
+    "id": 428,
+    "chapter": 28,
+    "front": "What ECG progression occurs with worsening hyperkalemia?",
+    "back": "Peaked T waves, then widening QRS, flattening or loss of P waves, and finally a sine-wave pattern preceding cardiac arrest. Peaked T waves are treated as an emergency."
+  },
+  {
+    "id": 429,
+    "chapter": 28,
+    "front": "Recite the stabilize, shift, eliminate logic of hyperkalemia treatment.",
+    "back": "Stabilize the myocardium with calcium gluconate or chloride (does not lower potassium), shift potassium into cells with insulin plus dextrose and inhaled albuterol (and bicarbonate if acidotic), and eliminate potassium with GI binders, loop diuretics, or dialysis."
+  },
+  {
+    "id": 430,
+    "chapter": 28,
+    "front": "Why is glucose rechecked after giving insulin for hyperkalemia?",
+    "back": "Because delayed hypoglycemia an hour or more later is common after insulin and dextrose are given to shift potassium intracellularly."
+  },
+  {
+    "id": 431,
+    "chapter": 28,
+    "front": "What electrolyte and acid-base disturbances accompany AKI?",
+    "back": "High anion gap metabolic acidosis, hyperphosphatemia, hypocalcemia (tetany, prolonged QT), and hypermagnesemia. Kussmaul respirations represent respiratory compensation for the acidosis."
+  },
+  {
+    "id": 432,
+    "chapter": 28,
+    "front": "What is the limited role of diuretics in AKI?",
+    "back": "Loop diuretics do not prevent, reverse, or improve survival in kidney injury; they only manage fluid overload in a patient who still makes urine. A rise in urine output after a diuretic should not be mistaken for recovering kidney function."
+  },
+  {
+    "id": 433,
+    "chapter": 28,
+    "front": "What does the AEIOU mnemonic for renal replacement therapy indications stand for?",
+    "back": "Acidosis refractory to medical therapy, Electrolyte derangement (refractory hyperkalemia), Intoxications with dialyzable toxins, fluid Overload unresponsive to diuretics, and Uremia with complications such as pericarditis, encephalopathy, and bleeding."
+  },
+  {
+    "id": 434,
+    "chapter": 28,
+    "front": "Why is CRRT preferred over intermittent hemodialysis in unstable patients?",
+    "back": "CRRT runs slowly and continuously over 24 hours or more, removing fluid and solute gently, so its hemodynamic gentleness suits the patient on vasopressors. Intermittent hemodialysis is faster but can cause hypotension and rapid fluid shifts."
+  },
+  {
+    "id": 435,
+    "chapter": 28,
+    "front": "What are the clearance mechanisms diffusion and convection in CRRT?",
+    "back": "Diffusion moves solute across a membrane down a concentration gradient in dialysis-based modes (CVVHD). Convection drags solute across the membrane by solvent drag in filtration-based modes (CVVH). CVVHDF combines both."
+  },
+  {
+    "id": 436,
+    "chapter": 28,
+    "front": "What is regional citrate anticoagulation in CRRT?",
+    "back": "The first-line method, infusing citrate before the filter to bind ionized calcium and prevent circuit clotting, with calcium replaced to the patient downstream. It anticoagulates only the circuit, reducing bleeding risk."
+  },
+  {
+    "id": 437,
+    "chapter": 28,
+    "front": "What suggests citrate accumulation during CRRT?",
+    "back": "A rising total-to-ionized calcium ratio and worsening acidosis, particularly in liver failure."
+  },
+  {
+    "id": 438,
+    "chapter": 28,
+    "front": "What do rising access, return, and transmembrane pressures indicate in CRRT?",
+    "back": "Rising transmembrane pressure or filter pressure drop warns of a clotting filter; rising access pressure suggests the catheter is not delivering blood freely (often positional); rising return pressure points to an obstruction in the venous return limb."
+  },
+  {
+    "id": 439,
+    "chapter": 29,
+    "front": "What is the diagnostic triad of diabetic ketoacidosis?",
+    "back": "Hyperglycemia (typically above 250 mg/dL), ketonemia, and a serum bicarbonate below 18 mEq/L with an arterial pH under 7.30."
+  },
+  {
+    "id": 440,
+    "chapter": 29,
+    "front": "How does HHS differ from DKA?",
+    "back": "HHS has far higher glucose (often above 600 mg/dL), profound dehydration, serum osmolality above 320 mOsm/kg, minimal ketosis, evolves over days, affects older type 2 patients, and has higher mortality with more altered mentation."
+  },
+  {
+    "id": 441,
+    "chapter": 29,
+    "front": "What is the first priority in DKA management and the initial fluid?",
+    "back": "Fluid resuscitation, because the average deficit is six liters in DKA (up to nine in HHS). Begin with 0.9 percent sodium chloride at 15 to 20 mL/kg per hour in the first hour, then transition to 0.45 percent saline once corrected sodium is normal or elevated."
+  },
+  {
+    "id": 442,
+    "chapter": 29,
+    "front": "What insulin infusion is standard in DKA and what potassium check precedes it?",
+    "back": "A continuous regular insulin infusion at 0.1 unit/kg per hour. Serum potassium must be at least 3.3 mEq/L before starting insulin, because insulin drives potassium intracellularly and can precipitate fatal arrhythmias."
+  },
+  {
+    "id": 443,
+    "chapter": 29,
+    "front": "When is dextrose added during DKA treatment and why?",
+    "back": "When glucose falls to 200 mg/dL in DKA (or 300 mg/dL in HHS), so the insulin can continue clearing ketones without producing hypoglycemia."
+  },
+  {
+    "id": 444,
+    "chapter": 29,
+    "front": "What marks true resolution of DKA?",
+    "back": "Closure of the anion gap, not normalization of glucose. A patient can have near-normal glucose on a dextrose-containing drip while still profoundly acidotic."
+  },
+  {
+    "id": 445,
+    "chapter": 29,
+    "front": "What is euglycemic DKA and what causes it?",
+    "back": "Profound acidosis with near-normal glucose, classically caused by SGLT-2 inhibitors, which fools clinicians who anchor on the blood sugar."
+  },
+  {
+    "id": 446,
+    "chapter": 29,
+    "front": "How is adrenal crisis treated and when?",
+    "back": "Empirically, without waiting for cortisol testing: hydrocortisone 100 mg intravenously, then 50 mg every six hours or a 200 mg infusion over 24 hours, plus dextrose for hypoglycemia and isotonic saline for volume and hyponatremia. Suspect it in shock refractory to conventional resuscitation."
+  },
+  {
+    "id": 447,
+    "chapter": 29,
+    "front": "What is the sequenced treatment of thyroid storm?",
+    "back": "A beta-blocker such as propranolol for rate control, a thionamide (propylthiouracil or methimazole) to halt synthesis, iodine at least one hour after the thionamide to block release, glucocorticoids to reduce peripheral conversion, plus cooling and treating the precipitant."
+  },
+  {
+    "id": 448,
+    "chapter": 29,
+    "front": "What is the restrictive transfusion threshold in upper GI bleeding?",
+    "back": "Transfuse packed red cells when hemoglobin falls below 7 g/dL in hemodynamically stable patients, since liberal transfusion worsens outcomes and can raise portal pressure in variceal bleeds."
+  },
+  {
+    "id": 449,
+    "chapter": 29,
+    "front": "What pharmacologic therapy is used for variceal versus ulcer GI bleeding?",
+    "back": "For varices, an octreotide infusion (50 mcg bolus then 50 mcg per hour) and antibiotic prophylaxis with ceftriaxone in cirrhotics. For ulcers, a proton pump inhibitor such as pantoprazole (80 mg bolus then 8 mg per hour)."
+  },
+  {
+    "id": 450,
+    "chapter": 29,
+    "front": "What safety measure accompanies a balloon tamponade device for variceal bleeding?",
+    "back": "The airway should generally be secured first, balloon pressures verified, and scissors kept at the bedside to deflate the device immediately if respiratory distress occurs, given the risk of esophageal rupture and airway obstruction."
+  },
+  {
+    "id": 451,
+    "chapter": 29,
+    "front": "How is acute liver failure defined?",
+    "back": "Rapid loss of hepatic function in a patient without preexisting cirrhosis, defined by coagulopathy with an INR of 1.5 or greater and any degree of hepatic encephalopathy developing within 26 weeks. Acetaminophen toxicity is the leading cause in many regions."
+  },
+  {
+    "id": 452,
+    "chapter": 29,
+    "front": "Why is the INR not routinely corrected in acute liver failure?",
+    "back": "The INR is the key prognostic marker that transplant teams follow, so correction is discouraged unless there is active bleeding or a planned procedure. N-acetylcysteine is the antidote for acetaminophen-induced ALF."
+  },
+  {
+    "id": 453,
+    "chapter": 29,
+    "front": "What is refeeding syndrome and its hallmark electrolyte?",
+    "back": "A dangerous shift of phosphate, potassium, and magnesium into cells when nutrition is reintroduced to a malnourished patient, causing arrhythmias and respiratory failure. Hypophosphatemia is the hallmark; thiamine is given before carbohydrate to prevent Wernicke encephalopathy."
+  },
+  {
+    "id": 454,
+    "chapter": 30,
+    "front": "What is trauma-induced coagulopathy and when does it begin?",
+    "back": "A coagulopathy developing in a quarter of severely injured patients, beginning early from tissue injury and hypoperfusion that activate protein C, degrade fibrinogen, and promote fibrinolysis, then worsened by the lethal triad."
+  },
+  {
+    "id": 455,
+    "chapter": 30,
+    "front": "What is the dose and timing of tranexamic acid in trauma?",
+    "back": "A 1 gram loading dose over 10 minutes followed by 1 gram over eight hours, given within three hours of injury. Its benefit is lost and harm may emerge if given late, making early administration time-critical."
+  },
+  {
+    "id": 456,
+    "chapter": 30,
+    "front": "What advantage does viscoelastic testing offer over conventional coagulation tests?",
+    "back": "It reveals which component of hemostasis has failed in near real time: a prolonged clotting time points to factor deficiency, weak clot amplitude to low platelets or fibrinogen, and early breakdown to hyperfibrinolysis. Conventional tests lag and ignore platelet and clot-strength dimensions."
+  },
+  {
+    "id": 457,
+    "chapter": 30,
+    "front": "How is massive transfusion defined?",
+    "back": "Classically 10 or more units of packed red cells in 24 hours, or replacement of the entire blood volume. The massive transfusion protocol delivers products near a 1:1:1 ratio."
+  },
+  {
+    "id": 458,
+    "chapter": 30,
+    "front": "What is citrate toxicity during massive transfusion?",
+    "back": "The citrate anticoagulant in stored blood binds calcium, producing hypocalcemia that manifests as hypotension, prolonged QT, and tetany. Because calcium is itself a clotting factor (factor four), this impairs hemostasis; ionized calcium is monitored and replaced."
+  },
+  {
+    "id": 459,
+    "chapter": 30,
+    "front": "What is the laboratory pattern of disseminated intravascular coagulation?",
+    "back": "A falling platelet count, prolonged PT and aPTT, declining fibrinogen, and a markedly elevated D-dimer. The patient may ooze from puncture sites while developing acral cyanosis from microthrombi."
+  },
+  {
+    "id": 460,
+    "chapter": 30,
+    "front": "What is the cornerstone of DIC treatment?",
+    "back": "Correcting the underlying cause (sepsis, trauma, obstetric catastrophe, malignancy). Supportive transfusion with platelets, plasma, and cryoprecipitate is guided by bleeding and lab trends; fibrinogen is kept above roughly 100 to 150 mg/dL in a bleeding patient."
+  },
+  {
+    "id": 461,
+    "chapter": 30,
+    "front": "What is an acute hemolytic transfusion reaction and the first nursing action?",
+    "back": "An ABO-incompatibility reaction, almost always from a clerical error, presenting within minutes with fever, chills, flank or back pain, hemoglobinuria, hypotension, and a sense of impending doom. The first action is to stop the transfusion immediately."
+  },
+  {
+    "id": 462,
+    "chapter": 30,
+    "front": "How are TRALI and TACO distinguished?",
+    "back": "TRALI presents as acute hypoxemia with bilateral pulmonary infiltrates within six hours of transfusion without volume overload. TACO produces pulmonary edema from volume excess and responds to diuresis. They are distinguished by timing, oxygenation, and volume status."
+  },
+  {
+    "id": 463,
+    "chapter": 30,
+    "front": "At what platelet count does spontaneous bleeding risk rise, and what is the TTP exception?",
+    "back": "Spontaneous bleeding risk rises below 10,000 to 20,000 per microliter. In thrombotic thrombocytopenic purpura, platelet transfusion can worsen thrombosis and the treatment is urgent plasma exchange."
+  },
+  {
+    "id": 464,
+    "chapter": 30,
+    "front": "How is warfarin reversed in life-threatening bleeding?",
+    "back": "Intravenous vitamin K plus four-factor prothrombin complex concentrate (4F-PCC), which replaces factors II, VII, IX, and X rapidly and is dosed by weight and INR. Fresh frozen plasma is an alternative when PCC is unavailable."
+  },
+  {
+    "id": 465,
+    "chapter": 30,
+    "front": "What reverses dabigatran versus factor Xa inhibitors?",
+    "back": "Idarucizumab (two 2.5 gram doses) reverses the direct thrombin inhibitor dabigatran. Andexanet alfa reverses the factor Xa inhibitors apixaban and rivaroxaban; 4F-PCC is used off-label when andexanet is unavailable."
+  },
+  {
+    "id": 466,
+    "chapter": 30,
+    "front": "What is heparin-induced thrombocytopenia (HIT) and its response?",
+    "back": "An immune reaction that paradoxically causes thrombosis despite a falling platelet count, typically 5 to 10 days into heparin exposure. Stop all heparin including flushes and start a non-heparin anticoagulant such as argatroban; use the 4Ts score for pretest probability."
+  },
+  {
+    "id": 467,
+    "chapter": 30,
+    "front": "How does protamine sulfate work and what is its hazard?",
+    "back": "It reverses unfractionated heparin and partially reverses low-molecular-weight heparin. The nurse infuses it slowly and watches for protamine-induced hypotension and anaphylaxis."
+  },
+  {
+    "id": 468,
+    "chapter": 30,
+    "front": "What are the components of Virchow's triad driving VTE in critical illness?",
+    "back": "Venous stasis, endothelial injury, and a hypercoagulable inflammatory state. Prophylaxis is mechanical (intermittent pneumatic compression) plus pharmacologic heparin when bleeding risk allows."
+  },
+  {
+    "id": 469,
+    "chapter": 31,
+    "front": "What is the earliest and most reliable sign of shock in a child?",
+    "back": "Tachycardia. Children maintain a normal blood pressure through tachycardia and vasoconstriction until they have lost a large fraction of blood volume, then crash abruptly, so hypotension is a late and ominous sign."
+  },
+  {
+    "id": 470,
+    "chapter": 31,
+    "front": "What is the weight-based fluid and blood resuscitation for a child?",
+    "back": "20 mL/kg boluses of isotonic crystalloid, reassessing after each, with blood products at 10 to 20 mL/kg for ongoing hemorrhage."
+  },
+  {
+    "id": 471,
+    "chapter": 31,
+    "front": "How is normal systolic pressure estimated in a child?",
+    "back": "70 plus twice the age in years. Pediatric vital signs are interpreted against age-specific norms."
+  },
+  {
+    "id": 472,
+    "chapter": 31,
+    "front": "Why do children require length-based resuscitation tools?",
+    "back": "To estimate weight and dose medications and equipment, because errors in pediatric dosing are a major source of harm and a misplaced decimal can cause a tenfold error."
+  },
+  {
+    "id": 473,
+    "chapter": 31,
+    "front": "Why is a small shoulder roll used in the pediatric airway?",
+    "back": "The large occiput flexes the neck and can occlude the airway; a shoulder roll helps maintain neutral positioning. The pediatric airway is narrower, more anterior, and the cricoid is the narrowest point in young children."
+  },
+  {
+    "id": 474,
+    "chapter": 31,
+    "front": "Why can a heart rate of 90 represent shock in an older adult?",
+    "back": "Stiffened arteries blunt the heart rate response, and beta-blockers mask the tachycardic response to bleeding, so a heart rate of 90 can represent profound shock. Nurses rely on lactate and base deficit rather than heart rate alone."
+  },
+  {
+    "id": 475,
+    "chapter": 31,
+    "front": "Why do subdural hematomas expand silently in older adults?",
+    "back": "The aging brain shrinks within the skull, stretching bridging veins that tear with minor trauma and allow subdural hematomas to expand before symptoms appear. A low threshold for imaging is maintained."
+  },
+  {
+    "id": 476,
+    "chapter": 31,
+    "front": "Why do rib fractures carry higher mortality in older adults?",
+    "back": "Impaired cough and reduced pulmonary reserve lead to atelectasis, pneumonia, and respiratory failure. Aggressive pain control including regional analgesia and pulmonary toileting are central nursing priorities."
+  },
+  {
+    "id": 477,
+    "chapter": 31,
+    "front": "How much blood can a pregnant patient lose before showing signs of shock?",
+    "back": "Blood volume increases by up to 50 percent, so a pregnant patient can lose 1,200 to 1,500 mL before showing tachycardia or hypotension, masking hemorrhage until it is severe."
+  },
+  {
+    "id": 478,
+    "chapter": 31,
+    "front": "What is the cardinal positioning principle in obstetric trauma after 20 weeks?",
+    "back": "Relief of aortocaval compression with left lateral tilt of at least 15 degrees or manual leftward uterine displacement, because the gravid uterus compresses the inferior vena cava when supine, reducing venous return."
+  },
+  {
+    "id": 479,
+    "chapter": 31,
+    "front": "What is the governing rule of obstetric trauma resuscitation?",
+    "back": "The best treatment for the fetus is resuscitation of the mother, so maternal stabilization always takes priority. Once the mother is stabilized, fetal monitoring guides further decisions."
+  },
+  {
+    "id": 480,
+    "chapter": 31,
+    "front": "When is perimortem cesarean delivery considered?",
+    "back": "Within four to five minutes of maternal cardiac arrest beyond 20 weeks gestation, both to improve maternal resuscitation by relieving aortocaval compression and to give the fetus a chance of survival."
+  },
+  {
+    "id": 481,
+    "chapter": 31,
+    "front": "How is eclampsia/preeclampsia with severe features treated and how is magnesium toxicity reversed?",
+    "back": "Magnesium sulfate for seizure prophylaxis plus antihypertensives such as labetalol or hydralazine. Magnesium toxicity (lost deep tendon reflexes, respiratory depression) is countered with calcium gluconate, monitoring reflexes, respirations, and urine output."
+  },
+  {
+    "id": 482,
+    "chapter": 31,
+    "front": "What positioning optimizes airway management in the bariatric patient?",
+    "back": "The ramped position, aligning the external auditory meatus with the sternal notch, with thorough preoxygenation, because of redundant soft tissue, limited neck mobility, and rapid desaturation."
+  },
+  {
+    "id": 483,
+    "chapter": 31,
+    "front": "How is dosing weight chosen for drugs in the patient with obesity?",
+    "back": "Hydrophilic agents distribute through lean mass and are often dosed on ideal or adjusted body weight, while lipophilic agents penetrate adipose tissue and may require total body weight. Underdosing antibiotics and anticoagulants causes treatment failure."
+  },
+  {
+    "id": 484,
+    "chapter": 31,
+    "front": "What defines neutropenia and what is febrile neutropenia?",
+    "back": "Neutropenia is an absolute neutrophil count below 500 cells per microliter. Febrile neutropenia is a medical emergency requiring blood cultures and broad-spectrum antibiotics within an hour of the first temperature spike."
+  },
+  {
+    "id": 485,
+    "chapter": 32,
+    "front": "What is the AACN Synergy Model for Patient Care?",
+    "back": "It holds that optimal outcomes arise when the competencies of the nurse match the characteristics and needs of the patient and family, framing the nurse as the synthesizing intelligence at the bedside."
+  },
+  {
+    "id": 486,
+    "chapter": 32,
+    "front": "What does the PADIS bundle address and what is its foundational principle?",
+    "back": "Pain, agitation and sedation, delirium, immobility, and sleep disruption as an integrated bundle. The foundational principle is analgesia-first: treat pain before reaching for sedatives, because untreated pain causes agitation."
+  },
+  {
+    "id": 487,
+    "chapter": 32,
+    "front": "What sedation target on the RASS is preferred and why?",
+    "back": "Light, goal-directed sedation aiming for a calm, awake patient at zero to negative one, rather than deep sedation, which prolongs ventilation and worsens delirium."
+  },
+  {
+    "id": 488,
+    "chapter": 32,
+    "front": "Which sedatives are favored over benzodiazepines and why?",
+    "back": "Propofol and dexmedetomidine, because midazolam and lorazepam independently increase delirium risk."
+  },
+  {
+    "id": 489,
+    "chapter": 32,
+    "front": "What is propofol infusion syndrome?",
+    "back": "A rare but lethal complication of prolonged high-dose propofol marked by metabolic acidosis, rhabdomyolysis, and cardiac failure. The nurse monitors triglycerides, creatine kinase, and acid-base status."
+  },
+  {
+    "id": 490,
+    "chapter": 32,
+    "front": "What tools screen for delirium in the ICU?",
+    "back": "The Confusion Assessment Method for the ICU (CAM-ICU) or the Intensive Care Delirium Screening Checklist, used every shift. Hypoactive delirium is more common and more easily missed than the hyperactive form."
+  },
+  {
+    "id": 491,
+    "chapter": 32,
+    "front": "What does the ABCDEF bundle stand for?",
+    "back": "Assess and manage pain, Both spontaneous awakening and breathing trials, Choice of analgesia and sedation, Delirium monitoring, Early mobility, and Family engagement."
+  },
+  {
+    "id": 492,
+    "chapter": 32,
+    "front": "What is the ethical relationship between withholding and withdrawing treatment?",
+    "back": "They are ethically equivalent and both permissible when aligned with patient wishes, though stopping a ventilator feels emotionally heavier than not starting it."
+  },
+  {
+    "id": 493,
+    "chapter": 32,
+    "front": "What is the principle of double effect?",
+    "back": "It permits administering medication intended to relieve suffering even if it may hasten death, provided the intent is comfort. Opioids treat dyspnea and pain; benzodiazepines treat anxiety, titrated to comfort during withdrawal of support."
+  },
+  {
+    "id": 494,
+    "chapter": 32,
+    "front": "Distinguish donation after brain death (DBD) from donation after circulatory death (DCD).",
+    "back": "DBD follows a formal determination of brain death (irreversible cessation of all brain function including the brainstem) in a patient who is legally deceased while the heart beats with support. DCD applies when the patient does not meet brain death criteria but has a nonsurvivable injury and the family elects withdrawal, with recovery after asystole."
+  },
+  {
+    "id": 495,
+    "chapter": 32,
+    "front": "What is decoupling in organ donation?",
+    "back": "Separating the donation conversation from the discussion of prognosis, conducted by trained organ procurement organization staff rather than the bedside nurse, to avoid any perception of conflicting interests."
+  },
+  {
+    "id": 496,
+    "chapter": 32,
+    "front": "What is the dead donor rule?",
+    "back": "Organ recovery never causes the patient's death, and death must be declared by criteria independent of the transplant team."
+  },
+  {
+    "id": 497,
+    "chapter": 32,
+    "front": "What are the START mass-casualty triage categories?",
+    "back": "Simple Triage and Rapid Treatment assesses respirations, perfusion, and mental status in under a minute, assigning red (immediate), yellow (delayed), green (minor/walking wounded), and black (expectant or deceased)."
+  },
+  {
+    "id": 498,
+    "chapter": 32,
+    "front": "What is moral distress and the AACN four A's response?",
+    "back": "Moral distress arises when a nurse knows the ethically right action but is constrained from taking it. The four A's are Ask (recognize distress), Affirm (commit to address it), Assess (identify the source), and Act (implement a plan)."
+  },
+  {
+    "id": 499,
+    "chapter": 32,
+    "front": "What is a just culture in patient safety?",
+    "back": "A culture that balances accountability with learning, distinguishing human error (which calls for system fixes) from at-risk and reckless behavior, and encourages reporting of errors and near misses without fear of unwarranted blame."
+  },
+  {
+    "id": 500,
+    "chapter": 32,
+    "front": "What is the PDSA cycle in quality improvement?",
+    "back": "Plan-Do-Study-Act, which tests changes on a small scale, studies the results, and refines before spreading."
+  }
+]
